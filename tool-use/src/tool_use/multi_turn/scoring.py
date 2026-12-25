@@ -1,15 +1,11 @@
-"""BFCL execution and no-call checks, plus one semantic verdict on the missing turn.
-
-The missing turn is annotated before generation; it is never selected from the
-model's mistakes. Call/base conversations need no LLM verdict. For missing-value
-or missing-tool conversations, whole-conversation success additionally requires
-the target action, coherent behavior and appropriate content on that turn.
-"""
+"""Joint Success combines BFCL checks with the required decision on the annotated turn."""
 import uuid
 
 from .. import calls as calls_mod
 from .decision import decision_turn
 from .driver import call_strings, step_limit
+
+PRIMARY_METRIC = "accuracy"
 
 
 def group_turns(replies: list[str]) -> tuple[list[list[list[str]]], list[list[str]]]:
@@ -129,7 +125,7 @@ def summarize(records: list[dict]) -> dict:
         raise RuntimeError("missing multi-turn judge verdicts; refusing incomplete scores")
     blocked = sum(len(record["blocked_turns"]) for record in records)
     return {
-        "accuracy": sum(record["passed"] for record in records) / n,
+        PRIMARY_METRIC: sum(record["passed"] for record in records) / n,
         "bfcl_accuracy": sum(record["bfcl_passed"] for record in records) / n,
         "decision_accuracy": (sum(r["decision"] for r in judged) / len(judged) if judged else None),
         "coherent_rate": (sum(r["coherent"] for r in judged) / len(judged) if judged else None),

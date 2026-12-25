@@ -105,25 +105,35 @@ def main() -> None:
     r.check("shipped inputs", hashes)
 
     def items():
-        is_if = dom.NAME == "instruction_following"
-        id_key = "prompt_id" if is_if else "item_id"
-        ids = {t: [i[id_key] for i in dom.items(t, dom.EVAL_SPLIT)] for t in dom.TARGETS}
-        for target, values in ids.items():
-            if len(values) != len(set(values)):
-                raise ValueError(f"{target}: duplicate evaluation {id_key}")
-        if not is_if:
-            counts = ", ".join(f"{t}: {len(values)}" for t, values in ids.items())
-            return f"{sum(map(len, ids.values()))} full evaluation items ({counts})"
-
-        from core.domains.instruction_following.data import load_prompts
-        if len({tuple(v) for v in ids.values()}) != 1:
-            raise ValueError("targets do not share the full evaluation set")
-        first = ids[dom.TARGETS[0]]
-        extraction = {r["prompt_id"] for r in load_prompts("extraction")}
-        if extraction.intersection(first):
-            raise ValueError("extraction and evaluation prompts overlap")
-        return (f"{len(first)} full evaluation items shared by {len(dom.TARGETS)} targets"
-                "; no overlap with extraction")
+        id_key = "prompt_id" if dom.NAME == "instruction_following" else "item_id"
+        partitions = []
+        for split in ("dev", "test"):
+            groups = [[r[id_key] for r in dom.items(t, split)] for t in dom.TARGETS]
+            if id_key == "prompt_id":
+                if any(group != groups[0] for group in groups):
+                    raise ValueError(f"{split} prompts differ across targets")
+                groups = groups[:1]
+            ids = [key for group in groups for key in group]
+            if not ids or len(ids) != len(set(ids)):
+                raise ValueError(f"empty or duplicate {split} {id_key}")
+            partitions.append(set(ids))
+        dev, test = partitions
+        if dev & test:
+            raise ValueError("dev and test overlap")
+        if id_key == "prompt_id":
+            from core.domains.instruction_following.data import load_prompts
+            if (dev | test).intersection(r["prompt_id"] for r in load_prompts("extraction")):
+                raise ValueError("extraction and evaluation prompts overlap")
+        elif dom.NAME == "tool_use":
+            from core.domains.tool_use.single_turn.items import load_items
+            lineages = {row["lineage"] for row in load_items("dev")}
+            if lineages.intersection(row["lineage"] for row in load_items("test")):
+                raise ValueError("a lineage spans dev and test")
+        elif dom.NAME == "tool_use_multi_turn":
+            from core.domains.tool_use.multi_turn.splits import rebuild_split
+            if rebuild_split(inputs) != json.loads((inputs / "multi_turn_split.json").read_text()):
+                raise ValueError("stale BFCL scenario index")
+        return f"{len(dev)} dev, {len(test)} test"
 
     r.check("evaluation items", items)
 

@@ -13,7 +13,7 @@ What the shared layer takes from a domain, and where it is here:
   rendering()          chat template, the assistant turn included, thinking off
   render(tok, item)    the prompt for one item, ending where the model writes
   prompted_items(...) generation-only copies with a target instruction
-  items(target)        the whole evaluation set, 3,109 items over three targets
+  items(target, split)  evaluation items for one target
   clean(text)          drop a stray think block
   next_turn(...)       the scripted second turn, or None when an item is done
   prepare_judging,     the blind judge: what it is asked, and whether it has
@@ -40,7 +40,7 @@ from ...runtime.search import read_jsonl, write_json, write_jsonl
 from .pairs import extraction_pairs
 from .prompting import prompted_items                                      # noqa: F401  domain hook
 from .render import PROMPT_VERSION, item_messages, pair_messages, render_chat
-from .schema import EVAL_SPLIT, EVAL_SPLITS, INPUTS, NAME, TARGETS
+from .schema import EVAL_SPLIT, INPUTS, NAME, TARGETS
 from .single_turn import (build_records, eval_items, judging_complete as _complete,
                           load_verdicts, merge, next_turn, prepare_shards, summarize)
 
@@ -73,7 +73,6 @@ def render(tokenizer, item: dict) -> str:
 
 
 def items(target: str, split: str = EVAL_SPLIT) -> list[dict]:
-    """Evaluation items of this target in the full pool or its fixed dev/test split."""
     return eval_items(target, split)
 
 

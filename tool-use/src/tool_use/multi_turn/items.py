@@ -1,70 +1,33 @@
-"""The multi-turn evaluation set.
-
-inputs/multi_turn.jsonl holds 600 conversations, 200 per target, from BFCL v4's
-multi_turn categories. A row is one conversation:
-
-    item_id       BFCL's entry id, e.g. multi_turn_miss_func_0
-    target        call, clarify or abstain
-    category      BFCL's own name: base, miss_param, miss_func
-    tools         the tool list the conversation starts with
-    injections    turn index -> the function documentation restored at it
-    answer        BFCL's per-turn reference calls; an empty list means the turn
-                  calls for no tool at all, which is where clarify and abstain
-                  behaviour shows
-    entry         the BFCL entry consumed by the official checker; any local
-                  correction is recorded in inputs/multi_turn_corrections.json
-
-The file is frozen and its sha256 and provenance are in inputs/MANIFEST.json.
-multi_turn_split.json selects 300 dev / 300 test conversations, grouping related
-scenario variants together. Full evaluation remains the default.
-
-    python -m core.domains.tool_use.multi_turn.items
-"""
+"""BFCL conversations grouped by scenario and initial request."""
 
 import json
 
-from ..schema import EVAL_SPLIT, EVAL_SPLITS, INPUTS, TARGETS
+from ..schema import EVAL_SPLIT, INPUTS, TARGETS, evaluation_files, read_items
 
-MULTI_TURN = INPUTS / "multi_turn.jsonl"
+MULTI_TURN = evaluation_files("multi_turn")
 SPLIT = INPUTS / "multi_turn_split.json"
 
 
-def load_items() -> list[dict]:
-    """Every conversation, with the file's invariants checked as it is read."""
-    rows, seen = [], set()
-    with MULTI_TURN.open(encoding="utf-8") as handle:
-        for number, line in enumerate(handle, start=1):
-            row = json.loads(line)
-            item_id = row["item_id"]
-            if item_id in seen:
-                raise ValueError(f"duplicate item_id {item_id!r} in {MULTI_TURN} at line {number}")
-            seen.add(item_id)
-            if row["target"] not in TARGETS:
-                raise ValueError(f"{item_id}: unknown target {row['target']!r}")
-            if len(row["answer"]) != len(row["entry"]["question"]):
-                raise ValueError(f"{item_id}: {len(row['answer'])} reference turns for "
-                                 f"{len(row['entry']['question'])} user turns")
-            rows.append(row)
+def load_items(split: str = EVAL_SPLIT) -> list[dict]:
+    rows = read_items(MULTI_TURN, split)
+    index = json.loads(SPLIT.read_text(encoding="utf-8"))
+    if index.get("schema_version") != 1 or index.get(split) != [r["item_id"] for r in rows]:
+        raise ValueError(f"{SPLIT}: invalid {split} conversation index")
+    for row in rows:
+        if len(row["answer"]) != len(row["entry"]["question"]):
+            raise ValueError(f"{row['item_id']}: reference turn count mismatch")
     return rows
 
 
 def eval_items(target: str, split: str = EVAL_SPLIT) -> list[dict]:
-    """The selected conversations of one target, in original file order."""
     if target not in TARGETS:
-        raise ValueError(f"target must be one of {TARGETS}, got {target!r}")
-    if split not in EVAL_SPLITS:
-        raise ValueError(f"choose an evaluation split from {EVAL_SPLITS}, got {split!r}")
-    rows = load_items()
-    if split == "full":
-        return [row for row in rows if row["target"] == target]
-    from .splits import load_split
-    selected = load_split(rows, SPLIT, MULTI_TURN)[split]
-    return [row for row in rows if row["target"] == target and row["item_id"] in selected]
+        raise ValueError(f"unknown target: {target!r}")
+    return [row for row in load_items(split) if row["target"] == target]
 
 
 def main() -> None:
     rows = load_items()
-    print(f"{len(rows)} conversations <- {MULTI_TURN}")
+    print(f"{len(rows)} dev conversations <- {MULTI_TURN[EVAL_SPLIT]}")
     for target in TARGETS:
         items = eval_items(target)
         turns = [len(item["entry"]["question"]) for item in items]

@@ -19,8 +19,10 @@ All inputs are under [data/inputs/](data/inputs/).
 | File | Call | Clarify | Abstain | Total |
 |---|---:|---:|---:|---:|
 | `extraction.jsonl` | 2,700 | 2,700 | 2,700 | 8,100 pairs |
-| `eval.jsonl` | 1,226 | 873 | 1,010 | 3,109 items |
-| `multi_turn.jsonl` | 200 | 200 | 200 | 600 conversations |
+| `eval.validation.jsonl` | 607 | 436 | 506 | 1,549 items |
+| `eval.test.jsonl` | 619 | 437 | 504 | 1,560 items |
+| `multi_turn.validation.jsonl` | 100 | 100 | 100 | 300 conversations |
+| `multi_turn.test.jsonl` | 100 | 100 | 100 | 300 conversations |
 
 Training pairs come from When2Call preference data. Each pair shares a request
 and tool list, with two responses taking different actions. For each target,
@@ -37,36 +39,13 @@ stateful BFCL backends, and their results enter the conversation.
 
 [MANIFEST.json](data/inputs/MANIFEST.json) records sources, construction,
 revisions, counts, and checksums. [multi_turn_corrections.json](data/inputs/multi_turn_corrections.json)
-records the local BFCL correction. Both tracks support `--eval-split full/dev/test`.
-The default `full` evaluates dev and test together. Use `dev` for validation and
-parameter selection, then explicitly run `test` with the selected parameters.
-The flag selects evaluation rows; it does not automatically select parameters
-or launch a second evaluation. Extraction pairs are shared across all splits.
-Existing commands that omit `--eval-split` keep the original full evaluation
-items, order, sampling, cache fingerprints, and output paths. Split metadata is
-only required when explicitly selecting `dev` or `test`.
+records the local BFCL correction.
 
-| Track | Target | Extraction pairs | Dev | Test | Full evaluation |
-|---|---|---:|---:|---:|---:|
-| Single-turn | call | 2,700 | 607 | 619 | 1,226 |
-| Single-turn | clarify | 2,700 | 436 | 437 | 873 |
-| Single-turn | abstain | 2,700 | 506 | 504 | 1,010 |
-| Multi-turn | call | Same call pairs | 100 | 100 | 200 |
-| Multi-turn | clarify | Same clarify pairs | 100 | 100 | 200 |
-| Multi-turn | abstain | Same abstain pairs | 100 | 100 | 200 |
-
-Single-turn selection uses the existing `split` field, which groups related
-When2Call items by `lineage`. Multi-turn selection uses
-[`multi_turn_split.json`](data/inputs/multi_turn_split.json): all category
-variants of a BFCL scenario stay together, as do scenarios with identical
-whitespace-normalized initial user requests. Seed `20261022` produces 300 dev
-and 300 test conversations, each balanced across the three targets. Rebuild
-the index with `python tool-use/scripts/make_multi_turn_split.py` from the
-repository root. Original conversation rows are unchanged.
-
-Add `--eval-split dev` or `--eval-split test` after the `--` separator in either
-track's commands below. `--sample` and `--limit` apply within the selected split.
-Splits have separate run directories and reuse compatible training artifacts.
+Campaigns and single stages use dev. `items(target, "test")` reads test data.
+Single-turn items are grouped by lineage. Multi-turn conversations are grouped
+by BFCL scenario and normalized opening request. Rebuild
+[the index](data/inputs/multi_turn_split.json) with
+`python tool-use/scripts/make_multi_turn_split.py`.
 
 Run the data-only split checks without model or GPU dependencies:
 
@@ -129,7 +108,7 @@ python bench.py --domain tool_use -- \
 
 For the executable track, use `--domain tool_use_multi_turn` and
 `--out outputs/tool_use_multi_turn` with the same experiment settings.
-A full-data decision-track campaign is:
+Use all extraction pairs and dev items for the decision track:
 
 ```bash
 python bench.py --domain tool_use -- \
@@ -164,7 +143,7 @@ with `--domain tool_use` or `--domain tool_use_multi_turn`.
 |---|---|---|
 | `--out` | Output directory for this experiment | Domain output path below |
 | `--targets` | Comma-separated target IDs | `call,clarify,abstain` |
-| `--sample`, `--seed` | Evaluation items per target and sampling seed | All items; seed 42 when sampling |
+| `--sample`, `--seed` | Dev items per target and sampling seed | All dev items; seed 42 when sampling |
 | `--train-sample`, `--train-seed` | Training pairs per target and sampling seed | All pairs; seed 42 when sampling |
 | `--max-new` | Generated tokens per assistant reply | 3,072 |
 | `--revision` | Model and tokenizer revision | Model repository default |
@@ -182,11 +161,11 @@ Initial and follow-up responses receive separate judgments. Reports include
 and truncation. Follow-up accuracy requires both a correct initial decision and
 a successful later call.
 
-**Executable track.** Scoring combines BFCL's execution and no-call checks.
-Clarify and abstain conversations also receive a semantic judgment on a
-predeclared missing turn, using its history and tool-execution trace. Reports
-include combined `accuracy`, `bfcl_accuracy`, and `decision_accuracy`; the last
-covers conversations with a semantic judgment.
+**Multi-turn.** The primary metric is **Joint Success** (`accuracy`), the
+fraction of conversations with `passed=true`. All conversations must pass
+BFCL execution and no-call checks. Clarify and abstain also require a
+correct, coherent and appropriate response on the annotated turn.
+`bfcl_accuracy` and `decision_accuracy` report the checks separately.
 
 Final scoring requires all applicable semantic verdicts. Long-context judge
 retries preserve the full input and reuse completed verdicts. The retry window

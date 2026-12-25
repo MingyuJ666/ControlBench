@@ -82,8 +82,7 @@ class Job:
 def child_command(run, stage, method, targets):
     argv = [sys.executable, "-m", "core.cli.run", stage, "--domain", run.domain.NAME,
             "--model", run.model, "--method", method, "--targets", ",".join(targets),
-            "--batch", str(run.batch), "--max-new", str(run.max_new),
-            "--eval-split", run.eval_split]
+            "--batch", str(run.batch), "--max-new", str(run.max_new)]
     if configured_output_root() is not None:
         argv += ["--out", str(configured_output_root())]
     if method not in BASELINES:

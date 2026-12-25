@@ -17,10 +17,10 @@ from .. import (PROTOCOL_VERSION, clean, judge_python, pairs,             # noqa
 from . import build_records, eval_items, next_turn, summarize
 from .driver import generation_record
 from . import judging
-from .scoring import merge
+from .scoring import PRIMARY_METRIC, merge
 from ..prompting import prompted_items                                # noqa: F401  domain hook
 from ..render import conversation, render_chat
-from ..schema import EVAL_SPLIT, EVAL_SPLITS, INPUTS, TARGETS        # noqa: F401
+from ..schema import EVAL_SPLIT, INPUTS, TARGETS        # noqa: F401
 
 NAME = "tool_use_multi_turn"
 
@@ -39,7 +39,6 @@ def render(tokenizer, item: dict) -> str:
 
 
 def items(target: str, split: str = EVAL_SPLIT) -> list[dict]:
-    """Conversations of this target in the full pool or its fixed dev/test split."""
     return eval_items(target, split)
 
 
@@ -112,6 +111,6 @@ def metrics(model, experiment, method, target, name, items_, split, extra=None) 
     summary = summarize(records)
     write_jsonl(out / "scores.jsonl", records)
     result = {**summary, "n": float(summary["n_total"]), **(extra or {})}
-    write_json(out / "summary.json", {**result, "n": summary["n_total"], "config": name,
+    write_json(out / "summary.json", {"primary_metric": PRIMARY_METRIC, **result, "n": summary["n_total"], "config": name,
                                       "method": method, "target": target, "split": split})
     return result

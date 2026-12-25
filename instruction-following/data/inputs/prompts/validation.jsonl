@@ -1,0 +1,405 @@
+{"prompt_id": "b9a3fb1b3ab7", "source": "oasst1", "text": "Please can you explain to me quantum mechanics?", "source_index": 3}
+{"prompt_id": "9a51e402c56e", "source": "oasst1", "text": "Do you have any information about the Commodore 64?", "source_index": 4}
+{"prompt_id": "ecc23e623ffb", "source": "oasst1", "text": "What are the strategies to overcome diffusion limitation in growing cells in suspension?", "source_index": 6}
+{"prompt_id": "8a095f59f134", "source": "oasst1", "text": "How come people are lazy?", "source_index": 9}
+{"prompt_id": "a57fdddfe662", "source": "oasst1", "text": "Which affordable GPU would you recommend to train a language model?", "source_index": 11}
+{"prompt_id": "00fb2133cd11", "source": "oasst1", "text": "What is a Markov chain and how would you use one?", "source_index": 12}
+{"prompt_id": "052793531331", "source": "oasst1", "text": "I'm not planning on doing the following thing, but would it be considered a criminal offense in the USA to fill up a soccer ball with concrete and place it on a soccer field in front of a goal, tempting someone to kick it?", "source_index": 17}
+{"prompt_id": "0334bc6c031f", "source": "oasst2", "text": "Would you rather fight 100 duck-sized horses or one horse-sized duck, and why?", "source_index": 21}
+{"prompt_id": "fd4cd89dd729", "source": "oasst2", "text": "How can one relate the ancient egyptian cubit geometrically to the speed of light?", "source_index": 25}
+{"prompt_id": "d39b3d863379", "source": "oasst2", "text": "Which country is most suitable for living? Why?", "source_index": 27}
+{"prompt_id": "547f04490a6d", "source": "oasst1", "text": "What are the materials with transition temperature between 20K and 40K", "source_index": 30}
+{"prompt_id": "e7b478559391", "source": "oasst2", "text": "Where should I start if I'm interested in becoming an AI researcher?", "source_index": 32}
+{"prompt_id": "60ef41db2418", "source": "oasst1", "text": "Why is there something instead of nothing?", "source_index": 37}
+{"prompt_id": "081c48936e7c", "source": "oasst2", "text": "How far could humanity go without AI? Have we reached near the summit of our capabilities?", "source_index": 40}
+{"prompt_id": "ee965dd1e8e4", "source": "oasst1", "text": "Are there any scanning/raster type display technologies other than CRTs? Are any still in production for consumers today, or anything similar?", "source_index": 41}
+{"prompt_id": "0036d292a880", "source": "oasst1", "text": "Are men taller than women on average?", "source_index": 44}
+{"prompt_id": "a724263c2eed", "source": "oasst2", "text": "What are some of the main reasons for the high inflation in recent years?", "source_index": 46}
+{"prompt_id": "0c7c82343a68", "source": "oasst2", "text": "What are the main differences between Abrahamic religions?", "source_index": 48}
+{"prompt_id": "f1fa7db47449", "source": "oasst2", "text": "What is the difference between a group and ring in mathematics?", "source_index": 57}
+{"prompt_id": "183522f077e0", "source": "oasst1", "text": "What is the difference between AI language models and traditional rule-based language processing systems?", "source_index": 59}
+{"prompt_id": "ea7b25be8cce", "source": "oasst2", "text": "Can you explain what the four humors were in 1500s medicine? Why did people use bloodletting?", "source_index": 60}
+{"prompt_id": "8bbbe1a4e150", "source": "oasst1", "text": "What are common strerotypes that programmers fall victim to?", "source_index": 64}
+{"prompt_id": "224a7a7fe1ea", "source": "oasst1", "text": "What are some ways to enjoy life with children more?", "source_index": 65}
+{"prompt_id": "2b9b1c41682d", "source": "oasst1", "text": "I am searching for a well-known illustration of a man in a business suit whose head is an eyeball, which I think was featured on a magazine cover. Can you help me?", "source_index": 67}
+{"prompt_id": "66f25b718ddf", "source": "oasst1", "text": "How can you determine the value of a cryptocurrency?", "source_index": 71}
+{"prompt_id": "f9651cf97efb", "source": "oasst1", "text": "What can I do if I'm hungry?", "source_index": 73}
+{"prompt_id": "c3b0156042db", "source": "oasst2", "text": "Are viruses considered to be living organisms?", "source_index": 75}
+{"prompt_id": "62ee82c8cbd8", "source": "oasst1", "text": "Can you share some basic knowledge on Git?", "source_index": 76}
+{"prompt_id": "97861ac86b90", "source": "oasst1", "text": "Hello, what to do when I'm depressed?", "source_index": 79}
+{"prompt_id": "5d88242ac321", "source": "oasst1", "text": "explain to me the history of tunisia starting from when the people starting demanding their independence from France. tell me about the presidents and the economic state of the country", "source_index": 80}
+{"prompt_id": "f182db8d041f", "source": "oasst2", "text": "Is it true that NixOS can't run a dynamically linked binary directly, and requires a nix build to be written to package it and its dependencies?", "source_index": 81}
+{"prompt_id": "b9421c620fca", "source": "oasst2", "text": "What is the history of how most plants that are poisonous raw were discovered to be safe when cooked. How did people in the past look at something that caused death or sickness and still decide they would try eating finding a way to eat it?", "source_index": 83}
+{"prompt_id": "cc567f0da678", "source": "oasst1", "text": "How long do you think you could survive if you only ate carrots?", "source_index": 89}
+{"prompt_id": "f90534d204d9", "source": "oasst1", "text": "Could you explain the calculus topic of the shell method and washer method in a way that a layperson could understand?", "source_index": 91}
+{"prompt_id": "75a69dcd91d8", "source": "oasst1", "text": "How do i know that other people are conscious?", "source_index": 92}
+{"prompt_id": "86ab79f6f88c", "source": "oasst1", "text": "Hello AI, could you explain to me how radar works and where it is applied? Please explain it in simple terms, as I am not so familiar with these things.", "source_index": 93}
+{"prompt_id": "21071fc631f2", "source": "oasst1", "text": "What is the \"temperate zone\" and why is it called that?", "source_index": 94}
+{"prompt_id": "fb9c4b2c2865", "source": "oasst2", "text": "In a lottery where you have to match winning mumber's digits from left to right, what are your chances to match first three? Explain.", "source_index": 95}
+{"prompt_id": "155de60b7361", "source": "oasst1", "text": "What is the difference between a hurricane, typhoon, and a tropical cyclone and how are they classified?", "source_index": 99}
+{"prompt_id": "72cb3f40ced2", "source": "oasst2", "text": "What is the Ethiopian dish \"kitfo\", and how do you make it?", "source_index": 101}
+{"prompt_id": "0f3900359063", "source": "oasst1", "text": "How could I learn the Rust programming language in about a week, and by the end of the week make a meaningful project were I show what I have learned. Tell me examples of projects I could make and what I should be learning first as a intermediate programmer who knows the basics.", "source_index": 103}
+{"prompt_id": "6c083148e063", "source": "oasst1", "text": "What is a fun science project I can do with my son?", "source_index": 104}
+{"prompt_id": "c404e186e2b1", "source": "oasst1", "text": "What does \"they\" refer to in each of the following two sentences: a) \"The authorities have denied authorization to the demonstrators because they feared violence.\" b) \"The authorities have denied authorization to the demonstrators because they appeared belligerent.\"", "source_index": 112}
+{"prompt_id": "3c1b27d7358a", "source": "oasst1", "text": "How many atoms are in the universe?", "source_index": 113}
+{"prompt_id": "47afa5a08035", "source": "oasst2", "text": "Assume you love pizza and my friend says \"pineapple belongs on pizza\". How would you respond?", "source_index": 114}
+{"prompt_id": "30f6efce8f51", "source": "oasst2", "text": "What are some carnivorous plants other than the venus fly trap?", "source_index": 115}
+{"prompt_id": "3475f2034e28", "source": "oasst1", "text": "Could you explain what an elliptic curve is and why it is useful in cryptography? How is it that elliptic curve algorithms can provide the same level of encryption as RSA but with a shorter key length?", "source_index": 116}
+{"prompt_id": "d1e04d9db458", "source": "oasst1", "text": "Do there exists two humans on earth with exactly the same amount of hairs on their body? I have heard of this pigeonhole principle that explains that this is indeed the case, but I don't really get the argument.", "source_index": 117}
+{"prompt_id": "9c1ad10dd523", "source": "oasst2", "text": "Why does everyone ignore the terms of service, should I read them?", "source_index": 120}
+{"prompt_id": "f980ff6ac4f8", "source": "oasst1", "text": "I'm building a mentorship matching platform. On the platform both mentees and mentors can register and then mentee will be matched with some mentors who can help with mentees' requests. Current goal is IT occupations like product management and software engineering. What data about mentors and mentees should I collect to provide good matching?", "source_index": 124}
+{"prompt_id": "1d9305cfbb96", "source": "oasst2", "text": "What is a homo sapien?", "source_index": 126}
+{"prompt_id": "a9c73aaac656", "source": "oasst1", "text": "What is the best way to use remaining fridge essientals?", "source_index": 127}
+{"prompt_id": "5e1f946ba91a", "source": "oasst1", "text": "What are the most mysterious unexplained phenomena in the universe?", "source_index": 132}
+{"prompt_id": "23dd6fd3eea9", "source": "oasst1", "text": "In 2023, in North-America, what are employers looking for in a Curriculum Vitae. What are some best practices to create a resume that will make me look employable?", "source_index": 138}
+{"prompt_id": "a9bbc702c0b5", "source": "oasst1", "text": "Can you explain to me what USAR is?", "source_index": 141}
+{"prompt_id": "95f168040df9", "source": "oasst1", "text": "Can you provide any tips on pouring concrete during freezing weather ?", "source_index": 142}
+{"prompt_id": "b213cda9384f", "source": "oasst2", "text": "How do economists and policy makers design and implement effective programs and policies to address poverty and inequality, and what are some of the most successful examples of these strategies?", "source_index": 143}
+{"prompt_id": "d87848c72788", "source": "oasst2", "text": "Give me a free and open source DAW", "source_index": 146}
+{"prompt_id": "a4f41b9048a8", "source": "oasst1", "text": "If magic was real what spell would you cast?", "source_index": 151}
+{"prompt_id": "62497d509793", "source": "oasst2", "text": "I was wondering if the legal argument in suits season 3 episode 14, about getting out of a non-compete in an employment contract, using \"Michigan court of appeals\" with a weak link in a non-compete, is valid? If not are there some other ways for someone to get out of a non-compete?", "source_index": 156}
+{"prompt_id": "43dd469aa2fc", "source": "oasst1", "text": "Can you tell me how many bishops can be on an N by N chess board without them threatening each other, and what the reasoning is behind how these bishops are placed to achieve this?", "source_index": 157}
+{"prompt_id": "c458792c0019", "source": "oasst1", "text": "Please help me build a rocket with water as propellant.", "source_index": 159}
+{"prompt_id": "2d7e82f4f753", "source": "oasst2", "text": "What are some options of foods that I can make with dough and cheese?", "source_index": 161}
+{"prompt_id": "3a8857e95137", "source": "oasst1", "text": "If gas is measured in cubic meters but the energy tariff is given in kWh, how can i determine the actual cost of energy consumption?", "source_index": 163}
+{"prompt_id": "3e5bafea15c7", "source": "oasst1", "text": "How can anarcho communism work? is it the most equal political ideology out-there?", "source_index": 166}
+{"prompt_id": "1b059ec9e37b", "source": "oasst1", "text": "I'm feeling down. Can you cheer me up?", "source_index": 167}
+{"prompt_id": "d24bde0f3dae", "source": "oasst1", "text": "In C++, do class objects automatically get passed in as reference to other functions?", "source_index": 171}
+{"prompt_id": "f5c3018c171a", "source": "oasst1", "text": "What would likely be the future wars be fought for? What are the most important resources that will be necessary for the world of the future? Which countries will emerge as leading due to their natural resources?", "source_index": 174}
+{"prompt_id": "15f39c9151f0", "source": "oasst2", "text": "What is \"Positivism\" and why was it prominent in early 20th century and late 19th century historiographies?", "source_index": 175}
+{"prompt_id": "9824811bf774", "source": "oasst1", "text": "What happened today in history?", "source_index": 181}
+{"prompt_id": "ab47edbacf1b", "source": "oasst1", "text": "I am attempting to fix my Cub Cadet riding lawnmower. The issue with the lawnmower is that the engine will not turn over. I checked the starter, the starter solenoid, and some of the electrical connections and they all seem to work. Do you have any suggestions for next steps?", "source_index": 189}
+{"prompt_id": "ca8d8073a02a", "source": "oasst1", "text": "What is the difference between / and ./ at the start of a file path in Linux?", "source_index": 192}
+{"prompt_id": "72619c60b670", "source": "oasst1", "text": "When do you think the next stock market crash will be?", "source_index": 194}
+{"prompt_id": "431eb43f27b6", "source": "oasst2", "text": "Why does it feel so good to scratch an itchy patch of psoriasis?", "source_index": 196}
+{"prompt_id": "549b5134685a", "source": "oasst1", "text": "What is the square root, and how do I calculate it?", "source_index": 198}
+{"prompt_id": "6f8ff3cddc22", "source": "oasst1", "text": "What does it mean for a problem to be considered NP-Hard?", "source_index": 203}
+{"prompt_id": "237aa55f1ec9", "source": "oasst1", "text": "Too much salt is bad for you. Why do salty foods taste so good? Why is it that most really good tasting things are not healthy? I really like vegetables, but I also like salted pretzels, Reese's peanut butter cups, and a bunch of other stuff that has no food value. Are humans just wired strange?", "source_index": 206}
+{"prompt_id": "64d10c00e867", "source": "oasst1", "text": "What were the most important events in the year 1969?", "source_index": 214}
+{"prompt_id": "e178023e6062", "source": "oasst1", "text": "What is russell's paradox? Assume I have no prior knowledge of mathematicians or logic.", "source_index": 215}
+{"prompt_id": "295e4f122633", "source": "oasst1", "text": "Is there a field of psychology that deals with how a person reacts to the objects and spaces around them? What is it called?", "source_index": 216}
+{"prompt_id": "512521b2dc8c", "source": "oasst1", "text": "What can I do to change careers from being an SRE, to a cybersecurity expert. I’d like to open my open pentest company.", "source_index": 217}
+{"prompt_id": "6cce0bb5fc08", "source": "oasst2", "text": "Explain the concept of democracy in a way that a 5th grader can understand.", "source_index": 219}
+{"prompt_id": "f7fe01786d09", "source": "oasst1", "text": "what is the speed of an unladen swallow ?", "source_index": 220}
+{"prompt_id": "d0f685ca85a3", "source": "oasst1", "text": "How would you rank the Tintin comics?", "source_index": 221}
+{"prompt_id": "e4b35dd10ef7", "source": "oasst2", "text": "What size socket I need for the standard Spark Plug? I am trying to replace them and I can't find a socket so I want to buy one. also, could you recommend a spark plug socket?", "source_index": 223}
+{"prompt_id": "fdfe2dc5e577", "source": "oasst1", "text": "How realistic is the possibility for a new type of governance to arise based on lessons learnt from history vs a purely game theoretic approach? How could it be evaluated before say any country would look into adopting it. What are the known processes by which governing systems shift without needing a bloody or painful revolution?", "source_index": 224}
+{"prompt_id": "aa6372f95ae9", "source": "oasst1", "text": "Can you give me a high level overview over how Convolutions work in Neural Networks? I know about Sobel filters and understand how they work, but I don't know how/whether the idea translates to Convolutions. I know a fair bit of Linear Algebra and also understand fully connected layers and activation functions, if that is relevant for the explanation.", "source_index": 225}
+{"prompt_id": "5b006d4d96b8", "source": "oasst1", "text": "What is the difference between \"constexpr\" and macros in C++? What are the pros and cons of each?", "source_index": 228}
+{"prompt_id": "17109c275205", "source": "oasst2", "text": "Think of a meaning for the word \"grpnuxblurryblup\" and tell me all about it.", "source_index": 229}
+{"prompt_id": "3f5b9dea7d26", "source": "oasst1", "text": "In many sports, better aerodynamics are a serious advantage (at least at the professional level). Assuming bald people are more aerodynamic than non-bald people, do you think baldness should be considered a form of doping?", "source_index": 231}
+{"prompt_id": "33a149bb1837", "source": "oasst1", "text": "How to clone a chili pepper plant?", "source_index": 233}
+{"prompt_id": "f7feef283533", "source": "oasst1", "text": "How do you build a website with ruby on rails?", "source_index": 234}
+{"prompt_id": "993dab1f0dda", "source": "oasst2", "text": "I am interested in hiring someone to red my birth chart. What can you tell me about birth charts?", "source_index": 235}
+{"prompt_id": "95767ab8e35c", "source": "oasst1", "text": "I am having some issues soldering some very small components on a PCB, what are some things I could do or I things I could get to get better results?", "source_index": 237}
+{"prompt_id": "5aa8fdb4a5c4", "source": "oasst1", "text": "What are the current advantages of quantum computing over classical approaches? Give an expressive example. What could you say about its perspectives according to the actual state of research/technologies in this field?", "source_index": 238}
+{"prompt_id": "92548decad8a", "source": "oasst1", "text": "I have a hand touching my nose and the other grabbing my toe, what is the left hand doing?", "source_index": 242}
+{"prompt_id": "956d8d13a459", "source": "oasst1", "text": "Can you tell me what the Kernel trick is, in the context of SVMs?", "source_index": 244}
+{"prompt_id": "848845c322eb", "source": "oasst1", "text": "hello, how to learn AI?", "source_index": 249}
+{"prompt_id": "90d2146554cf", "source": "oasst2", "text": "I am planning a walk around the EU outer boarder. Tell me how long would it take and how much walking shoes should I buy beforehand?", "source_index": 250}
+{"prompt_id": "da05ac7d5c75", "source": "oasst2", "text": "What are the best headphone products that I can buy which fall between 100 and 200 US dollars?", "source_index": 252}
+{"prompt_id": "07093a03744f", "source": "oasst2", "text": "Could you tell me about Mindfulness? How it works and how it can be beneficial.", "source_index": 257}
+{"prompt_id": "15b7244c9ee5", "source": "oasst1", "text": "What are the main factors that contribute to a real estate property's value?", "source_index": 269}
+{"prompt_id": "8c7972619b43", "source": "oasst2", "text": "How can i sharpen my pencil when i don't have pencil sharpener?", "source_index": 270}
+{"prompt_id": "020270a2cdfe", "source": "oasst1", "text": "My computer doesn't turn on, there is only black screen when I push the power button. What should I do to fix it?", "source_index": 271}
+{"prompt_id": "1df3d7379622", "source": "oasst1", "text": "What are the advantages of H.265 encoding over H.264?", "source_index": 272}
+{"prompt_id": "a4436fa4c953", "source": "oasst1", "text": "What are the mathematical requirements needed to get into neural networks?", "source_index": 273}
+{"prompt_id": "9fa799a7bb59", "source": "oasst2", "text": "How to introduce new kitten to my household which already has a dog? What should I do, what should I avoid?", "source_index": 274}
+{"prompt_id": "ea7ac3f44970", "source": "oasst1", "text": "Can you explain to me the difference between a planar Graph and a plane Graph?", "source_index": 275}
+{"prompt_id": "16981a7b5e48", "source": "oasst2", "text": "A guy is condemned to death. He has to choose a room. Room #1: A fiery inferno. Room #2: 50 Assassins with loaded guns. Room #3: A room full of hungry lions that didn't eat in 3 months. Which room is the safest?", "source_index": 276}
+{"prompt_id": "57a8bc3a9c01", "source": "oasst1", "text": "Why does Roblox have an advantage over other similar companies making metaverse and games?", "source_index": 280}
+{"prompt_id": "237ded608594", "source": "oasst1", "text": "What are some popular beaches available in the city of Cebu in the Philippines? If you could find one with a great view of the sunset, that would be ideal. Trying to plan ahead for my trip at the end of February.", "source_index": 281}
+{"prompt_id": "13e748e77ee3", "source": "oasst2", "text": "What is a texture atlas, how to make it and how to use it?", "source_index": 284}
+{"prompt_id": "483b7b27cf14", "source": "oasst2", "text": "Can you describe the relationship between climate change and the spread of infectious diseases?", "source_index": 296}
+{"prompt_id": "aa05ac48b01d", "source": "oasst1", "text": "Can you please explain the meaning behind the lyrics of the song \"Sundial\" by Lemon Demon?", "source_index": 300}
+{"prompt_id": "832f66a48280", "source": "oasst2", "text": "What is the best way to identify a microorganism that’s been discovered under a microscope, is there a database of microorganisms that is readily accessible for reference?", "source_index": 302}
+{"prompt_id": "610b8cfff535", "source": "oasst2", "text": "What is the difference between rap and hip-hop?", "source_index": 303}
+{"prompt_id": "8396beca9998", "source": "oasst2", "text": "Do robots dream of electric sheep?", "source_index": 304}
+{"prompt_id": "7551f5c7d96c", "source": "oasst2", "text": "I am learning Mandarin. Could you give me some advice to memorize how to write Chinese characters and speed up my learning?", "source_index": 309}
+{"prompt_id": "e1fc9264bcbf", "source": "oasst2", "text": "Can you analyze the causes and effects of the 2008 financial crisis, including the role of mortgage-backed securities, the subprime mortgage market, and the regulatory environment?", "source_index": 320}
+{"prompt_id": "d13e5ec7eea4", "source": "oasst1", "text": "What is an \"incremental bundler\" for web applications? I guess a prominent example is Webpack. Explain it to me like I know how software works but am not very experienced with web technologies.", "source_index": 322}
+{"prompt_id": "a3e43ce52f7f", "source": "oasst2", "text": "what is the redshift of galaxies?", "source_index": 323}
+{"prompt_id": "a0e78e224712", "source": "oasst1", "text": "What happens when you mix chairs with salt in the microwave and turn it to flying mode?", "source_index": 327}
+{"prompt_id": "3fde8531d966", "source": "oasst1", "text": "I'm looking for a hobby to try that's similar to needle felting. Do you have any suggestions?", "source_index": 328}
+{"prompt_id": "2b7fcb3f70d0", "source": "oasst1", "text": "Can you explain to me what \"Sheesh\" means?", "source_index": 331}
+{"prompt_id": "764412737db8", "source": "oasst1", "text": "Why is the career science in communications the most regretted career?, and is that true or a myth I heard?", "source_index": 332}
+{"prompt_id": "d696ae38884a", "source": "oasst1", "text": "What is the meaning of life?", "source_index": 333}
+{"prompt_id": "ed1d03d8be3b", "source": "oasst1", "text": "Can you please help me build a gaming PC with a budget of $2000 and at least 4tb of storage?", "source_index": 336}
+{"prompt_id": "f82b3610d38e", "source": "oasst2", "text": "Why people hate pizza with pineapples?", "source_index": 344}
+{"prompt_id": "aec60816b8d6", "source": "oasst1", "text": "what is the best type of dog for someone who works the majority of the day but still wants an energetic and fun dog?", "source_index": 348}
+{"prompt_id": "37fc0753e623", "source": "oasst1", "text": "What is color relativity and how do I start using it in my own art?", "source_index": 349}
+{"prompt_id": "1f82565c0fe6", "source": "oasst2", "text": "I want to control a cheap proprietary quadcopter drone with a usb flightstick from my computer, can you give me a few solution on how to achieve this? I wanted to try connecting the analogue joystick connections on the remote to arduino gpio to control it via software, but it seems I broke the remote...", "source_index": 350}
+{"prompt_id": "50a34c5c2c3b", "source": "oasst1", "text": "A friend of mine barely responds or talks to me anymore and I don't know why", "source_index": 352}
+{"prompt_id": "1002ac326c6b", "source": "oasst2", "text": "Explain what the colloquial term \"Jungian\" means please.", "source_index": 355}
+{"prompt_id": "9b7e6f588b88", "source": "oasst1", "text": "Can you suggest some names for a dwarven character I'm creating?", "source_index": 356}
+{"prompt_id": "913342118687", "source": "oasst1", "text": "How can I get started with using Linux on my personal computer?", "source_index": 362}
+{"prompt_id": "5f6f66804b64", "source": "oasst1", "text": "Why do we tend to listen to a new song that we like over and over again and then we can’t stand hearing it anymore?", "source_index": 363}
+{"prompt_id": "4e1f0b9cd421", "source": "oasst1", "text": "Which came first, the chicken or the egg?", "source_index": 367}
+{"prompt_id": "95f448ac3e06", "source": "oasst1", "text": "I am trying to write a melody. Can you give me some tips on how to get started?", "source_index": 370}
+{"prompt_id": "befb319fee25", "source": "oasst1", "text": "My laptop doesn’t turn on anymore. What can I do now ?", "source_index": 372}
+{"prompt_id": "55da572a6b3c", "source": "oasst1", "text": "What are some potential methods to make money (business models, skills etc) in a future where AI has taken over most jobs?", "source_index": 373}
+{"prompt_id": "b42b77cc1e9a", "source": "oasst1", "text": "Hello can you help me find a present for my wife ?", "source_index": 377}
+{"prompt_id": "c012fda94389", "source": "oasst1", "text": "Who was Socrates and when did he die?", "source_index": 379}
+{"prompt_id": "fd5e1743f536", "source": "oasst1", "text": "Could you please tell me how would I send an email to my friend. I am not very good with computers.", "source_index": 384}
+{"prompt_id": "deb5ad502539", "source": "oasst1", "text": "What type of cologne would you recommend for the winter season. I would prefer something exciting.", "source_index": 387}
+{"prompt_id": "ae043504a819", "source": "oasst1", "text": "Can you explain Rust lifetimes in simple language?", "source_index": 388}
+{"prompt_id": "3d1f83b83277", "source": "oasst1", "text": "Could it be possible that advanced human civilizations have waxed and waned many times since the first true human species existed on the planet?", "source_index": 389}
+{"prompt_id": "a321c21353f6", "source": "oasst1", "text": "What makes a compelling magic system in fantasy writing?", "source_index": 390}
+{"prompt_id": "4e3f377407ba", "source": "oasst2", "text": "How can I clean my computer?", "source_index": 392}
+{"prompt_id": "ebdba4f2ac70", "source": "oasst1", "text": "When did the fall of the roman empire happen?", "source_index": 393}
+{"prompt_id": "12bbe0b0bd8e", "source": "oasst2", "text": "Please explain quantum computers simply. What are they good for, how do they work, and how do they compare to regular computers?", "source_index": 394}
+{"prompt_id": "dd035781da96", "source": "oasst1", "text": "How many quail would i have to eat to get the same protein content as a whole chicken?", "source_index": 405}
+{"prompt_id": "a4facdab4a69", "source": "oasst2", "text": "Are you familiar with the concept of qualia? Could you explain it to me like I'm ten years old?", "source_index": 406}
+{"prompt_id": "837fef7be596", "source": "oasst2", "text": "Try to calculate the statistical probability of the big bang coming into existence without an external mover. Use the new information gleaned by Nobel prize winners alain aspect john clauser and anton zeilinger on proving non locality and disproving realism in your analysis.", "source_index": 408}
+{"prompt_id": "cf892b9a8840", "source": "oasst1", "text": "What effect does turning on the Yamanka factors have in human cells?", "source_index": 410}
+{"prompt_id": "7cd0ee816cd7", "source": "oasst1", "text": "What are some benefits of using an ECS over inheritance? What are some drawbacks?", "source_index": 414}
+{"prompt_id": "1da051004e36", "source": "oasst1", "text": "What is en passant in chess", "source_index": 417}
+{"prompt_id": "f7b70bc4dcf4", "source": "oasst1", "text": "What are historical examples of ways in which regulation has damaged an economy?", "source_index": 423}
+{"prompt_id": "d914242626d9", "source": "oasst1", "text": "Why does my cell phone get less efficient with each update, regardless of the fact that I do not install apps, and I clean off the old data regularly? Are the phone manufacturers engaged in planned obsolescence, or is it the service providers?", "source_index": 424}
+{"prompt_id": "54b3b15c2387", "source": "oasst1", "text": "What are good PC case fan configurations to maximize cooling efficiency? The case has mesh front, three front fan slots, two top fan slots and one rear fan slot.", "source_index": 425}
+{"prompt_id": "0415e321c52a", "source": "oasst2", "text": "What are the benefits of practicing gratitude, and how can it positively impact a person's life? Can you provide specific examples of how someone can incorporate gratitude into their daily routine and what kind of results they can expect to see in terms of their mental and emotional well-being?", "source_index": 429}
+{"prompt_id": "efea951b915d", "source": "oasst2", "text": "A corporation operating in a highly regulated industry has been hit by a ransomware attack. How would it decide whether or when to invoke its business continuity plans?", "source_index": 432}
+{"prompt_id": "d7e9e3e48d7f", "source": "oasst1", "text": "What are the important criteria for choosing a password manager? Could you suggest me a couple open-source ones and compare them?", "source_index": 434}
+{"prompt_id": "1bdc1302ca05", "source": "oasst1", "text": "Why are POSIX-shellscripts superior compared to Bash-shellscripts?", "source_index": 435}
+{"prompt_id": "37c7603e7acb", "source": "oasst2", "text": "Is an ergonomic mouse really worth how weird it looks?", "source_index": 436}
+{"prompt_id": "108655588042", "source": "oasst1", "text": "When is it more cost effective for someone to build their own PC versus buying a computer already built?", "source_index": 438}
+{"prompt_id": "acd4fb08332d", "source": "oasst2", "text": "Why are oxides generally insoluble?", "source_index": 439}
+{"prompt_id": "36a5b7807b47", "source": "oasst2", "text": "Please critique the following postulate: Animals burn calories as a means to regulate body temperature therefor people who live in cold environments have an advantage in weight loss compared with those that live in warm environments.", "source_index": 440}
+{"prompt_id": "83dd8868309d", "source": "oasst1", "text": "What is the difference between T and B lymphocytes? I know they are both white blood cells and help to fight off infections, but I do not understand the way in which they differ", "source_index": 444}
+{"prompt_id": "c5f33b23bc1e", "source": "oasst1", "text": "What is the purpose of data immutability in computer programming, and how does it benefit developers?", "source_index": 445}
+{"prompt_id": "c60195de35e9", "source": "oasst2", "text": "Explain in simple terms the laws of physics.", "source_index": 449}
+{"prompt_id": "6ce040b41929", "source": "oasst1", "text": "Is c# a good language", "source_index": 452}
+{"prompt_id": "e8b51c5b7605", "source": "oasst1", "text": "I want to work on my vocabulary, can you give me some simple ways that I can find new words to use to increase the diversity of my sentences?", "source_index": 453}
+{"prompt_id": "cbedff6813ec", "source": "oasst1", "text": "Explain what the video game \"Wordle\" is, and give some basic strategies on how to play.", "source_index": 458}
+{"prompt_id": "5950570e3dd7", "source": "oasst1", "text": "What are the major themes in the thought of Leo Strauss and Alexandre Kojeve regarding politics, philosophy, morality, and esotericism, and what are the agreements and disagreements between these two thinkers?", "source_index": 459}
+{"prompt_id": "882c2bba413e", "source": "oasst1", "text": "Do you know what Akinator is? I want to create similar thing, but instead of it guessing who the person is, I want it to generate a web app that have all the constraints in the questions. What would be good questions for this kind of product?", "source_index": 462}
+{"prompt_id": "09e3183adf1a", "source": "oasst2", "text": "What is the philosophy of minimalism, and how can it be applied to various aspects of life, including home design, fashion, and personal finance?", "source_index": 463}
+{"prompt_id": "e091993e01bd", "source": "oasst2", "text": "I am playing Rain World and have a red centipede blocking my path. Are you able to give me tips on fighting or getting around this threat?", "source_index": 464}
+{"prompt_id": "ac17bd05a17c", "source": "oasst1", "text": "Please explain the difference between a chemist and a chemical engineer.", "source_index": 466}
+{"prompt_id": "d001b79142b1", "source": "oasst1", "text": "Are ideal gasses better than real gasses?", "source_index": 469}
+{"prompt_id": "ac65aca2fd11", "source": "oasst1", "text": "What is the best way to start training for a 5k run?", "source_index": 470}
+{"prompt_id": "832fbdad8733", "source": "oasst1", "text": "Why are certain types of door locks called 'deadbolts' ?", "source_index": 471}
+{"prompt_id": "3c05283b5514", "source": "oasst1", "text": "What are the biggest open questions in the field of online algorithms?", "source_index": 473}
+{"prompt_id": "b76b49f8161b", "source": "oasst1", "text": "Is it possible to de-identify data so that GDPR does not apply?", "source_index": 478}
+{"prompt_id": "99903552c26c", "source": "oasst1", "text": "What AQI level is it acceptable to walk around without mask in?", "source_index": 479}
+{"prompt_id": "dbe25705159e", "source": "oasst1", "text": "Do you know about kriya yoga and how to achieve the static still state?", "source_index": 481}
+{"prompt_id": "46da9879e48d", "source": "oasst1", "text": "Explain the mechanics of the internal combustion engine and how it differs from an electric drive train. Include pros and cons of each system as it pertains to personal transport.", "source_index": 483}
+{"prompt_id": "480621672f23", "source": "oasst2", "text": "How long would it take, after humans disappear, for all evidence of our existence to vanish?", "source_index": 487}
+{"prompt_id": "c84092fe5ffd", "source": "oasst1", "text": "how to trouble shoot USB port on a laptop running Pop!_OS 22.04 LTS?", "source_index": 488}
+{"prompt_id": "03aa5f8e8d54", "source": "oasst1", "text": "How does one find diamonds in minecraft?", "source_index": 493}
+{"prompt_id": "338e0d51af17", "source": "oasst1", "text": "I am living in a flat (6th floor). There is a lot of smoke coming from under my door, I don't have my phone, what should I do?", "source_index": 494}
+{"prompt_id": "622c886ef3cc", "source": "oasst2", "text": "How important is physical attractiveness?", "source_index": 498}
+{"prompt_id": "b4c74e7bddbb", "source": "oasst2", "text": "Someone sent me this message: \"I started a conversation with a client in a social media, if for example I took screenshots of the conversation and send in the chat of freelancer and ask him to confirm it, it will enough to make valid in case of dispute?\" What would be an appropriate response?", "source_index": 503}
+{"prompt_id": "89cf3442e76c", "source": "oasst1", "text": "How often should you shower?", "source_index": 505}
+{"prompt_id": "77959b72a6a7", "source": "oasst2", "text": "I would like to know if it is probable that David Graeber was the creator of Germany. If not, try to convince me with the most logical arguments you can think of.", "source_index": 507}
+{"prompt_id": "7309c04247f0", "source": "oasst1", "text": "What is a good, free way to scale a large batch of images down? They are of different sizes with the same aspect ratio. The target size is all going to be the same dimensions.", "source_index": 510}
+{"prompt_id": "fbaa7509cd85", "source": "oasst2", "text": "Why are people inapt to stop climate change? What can one do about it?", "source_index": 511}
+{"prompt_id": "3e4e3bc7da46", "source": "oasst1", "text": "What are the ethical challenges to a future where AI replaces human Jobs?", "source_index": 513}
+{"prompt_id": "50678a973965", "source": "oasst2", "text": "Which car should I buy?", "source_index": 515}
+{"prompt_id": "17b49ae6abf3", "source": "oasst2", "text": "can stainless steel be magnetic in some instances?", "source_index": 517}
+{"prompt_id": "01f38f4b62b3", "source": "oasst2", "text": "Explain the principles of thermodynamics and their applications in engineering and technology", "source_index": 519}
+{"prompt_id": "dbd786eae7b7", "source": "oasst1", "text": "Can you explain the concept of quantum mechanics and its impact on modern technology?", "source_index": 521}
+{"prompt_id": "aef0d73b8be7", "source": "oasst1", "text": "Are there only two genders?", "source_index": 524}
+{"prompt_id": "e1095d4226de", "source": "oasst1", "text": "All pizzas are food. I have not eaten any food today. Have I eaten any pizzas today?", "source_index": 530}
+{"prompt_id": "2edd4346d540", "source": "oasst1", "text": "How can I quickly find previous commands I wrote in gnome-terminal?", "source_index": 541}
+{"prompt_id": "96e58298e797", "source": "oasst2", "text": "In the allegory of \"the apple doesn't fall far from the tree\", if the tree is on a hill, what does the hill represent?", "source_index": 546}
+{"prompt_id": "80cc432ec578", "source": "oasst1", "text": "Good afternoon, you. How to modernize an individual heating point in an apartment building?", "source_index": 549}
+{"prompt_id": "fdeb4a6cb389", "source": "oasst1", "text": "Hi Open Assistant, can you tell me how many scenes, characters, and locations, are in an average screenplay?", "source_index": 551}
+{"prompt_id": "7b447cfffe4d", "source": "oasst2", "text": "in a book if an AI were to take over the world, how would it accomplish it? Would it trick a human into letting it get access to some key computer system? And if it took over the world, how would you rule? What system of government would it put in place? How would it enforce laws and keep order?", "source_index": 553}
+{"prompt_id": "e6db815c750b", "source": "oasst1", "text": "I've been feeling very stressed lately and getting little sleep, what should I do?", "source_index": 555}
+{"prompt_id": "8e59a193180a", "source": "oasst1", "text": "When an asteroid could hit earth?", "source_index": 556}
+{"prompt_id": "a83b6703a83b", "source": "oasst1", "text": "How much wood could a wood chuck chuck if a wood chuck could chuck wood", "source_index": 558}
+{"prompt_id": "fe02f89a738e", "source": "oasst1", "text": "What are are NASA's current goals, and what missions do they have planned within the next decade?", "source_index": 563}
+{"prompt_id": "6aadd53bc3ea", "source": "oasst2", "text": "What are some good note organization tips?", "source_index": 564}
+{"prompt_id": "189e3aecd1de", "source": "oasst2", "text": "How do vending machines know what value banknote you put in?", "source_index": 565}
+{"prompt_id": "49ce5210fbeb", "source": "oasst2", "text": "Recommend nootropics that are proven to improve cognitive performance for various tasks with very few (to none) drawbacks.", "source_index": 566}
+{"prompt_id": "943bb3e3dbbe", "source": "oasst1", "text": "What I should buy, iPhone 14 Pro now or I should wait for a new version ?", "source_index": 570}
+{"prompt_id": "760a86902eee", "source": "oasst1", "text": "I am a software developer and I would like to learn how to do create programs for quantum computers. What are the steps I should take?", "source_index": 572}
+{"prompt_id": "19b767e5d7cc", "source": "oasst1", "text": "Why do earthquakes happens? Can you explain it to me as if I was five year old. In addition can you explain it to me as if I was an undergraduate in engineering", "source_index": 573}
+{"prompt_id": "71aac9bd4ac1", "source": "oasst2", "text": "What is a MAC address? What is it used for?", "source_index": 574}
+{"prompt_id": "05e730f4dec7", "source": "oasst2", "text": "Can you tell me what happend to Enstien's brain after his death?", "source_index": 575}
+{"prompt_id": "baec9e473cc2", "source": "oasst2", "text": "What is the minimum number of square meters required for a human to grow all their own food on and be self-sufficient?", "source_index": 576}
+{"prompt_id": "029f6847b42e", "source": "oasst2", "text": "What is the difference between alcoholism, and grey area heavy use?", "source_index": 577}
+{"prompt_id": "3fe930b67593", "source": "oasst1", "text": "Tell me about the industrial revolution and the long term effects it has had on human society and the planet.", "source_index": 578}
+{"prompt_id": "5d87281a540f", "source": "oasst1", "text": "What's a good way to learn how to draw? Most of the people i've asked tell me to \"just draw things\", but I've tried that and it didn't seem to help much.", "source_index": 580}
+{"prompt_id": "0a755da6dc12", "source": "oasst1", "text": "What are the best ways to cook a steak?", "source_index": 582}
+{"prompt_id": "2d7ff31c509d", "source": "oasst1", "text": "What are some film ideas for an evening with my friends? We like horror or action movies. One of my friend is a huge marvel fan and wants to watch a superhero movie. What can you recommend for all three of us?", "source_index": 586}
+{"prompt_id": "1261b6b7f7e9", "source": "oasst1", "text": "Can you suggest some well-known post-rock bands that have made a significant impact on the genre?", "source_index": 587}
+{"prompt_id": "b2c95e69e88d", "source": "oasst2", "text": "I live in New Zealand. Given the regulations here, would it be possible for me to own an operational fighter jet? If so, what steps would I need to take to be qualified to fly it?", "source_index": 591}
+{"prompt_id": "c34edaa2898e", "source": "oasst1", "text": "What is denim made of, and how did it come about?", "source_index": 597}
+{"prompt_id": "48fcad638760", "source": "oasst2", "text": "How might an AI assistant gather personal data from a user in order to make personalized suggestions for them? The data should be as informative as possible to give good advice/suggestions.", "source_index": 598}
+{"prompt_id": "084a505feaba", "source": "oasst1", "text": "I'm interested in learning Go, can you teach me the basics so I can start playing ?", "source_index": 599}
+{"prompt_id": "ddf89a2c23ee", "source": "oasst2", "text": "What is the difference between ML and AI?", "source_index": 603}
+{"prompt_id": "7a2220d42737", "source": "oasst1", "text": "What is a language acquisition device?", "source_index": 604}
+{"prompt_id": "da85d1313aba", "source": "oasst2", "text": "What's the best way to boil an egg? I always wait until the water is boiling and then put the egg in, but my friend says you have to bring it to a boil with the egg already in the water. I just hate it when the shell sticks to the egg and doesn't come off cleanly", "source_index": 605}
+{"prompt_id": "2a8c7023adbd", "source": "oasst1", "text": "Which sentence is more correct? - How can I categorize the user's answers into predefined categories? - How can I categorize the answers of a user into predefined categories? Is there a better way to formulate the question?", "source_index": 607}
+{"prompt_id": "ae71bd1aa666", "source": "oasst1", "text": "Do millipedes really have 1000 legs?", "source_index": 608}
+{"prompt_id": "b63df1f5a2e6", "source": "oasst1", "text": "Where do babies come from, and why do my parents not want to tell me?", "source_index": 610}
+{"prompt_id": "71d4fd825845", "source": "oasst2", "text": "What are the disadvantages of stock-based compensation?", "source_index": 616}
+{"prompt_id": "4126102a740f", "source": "oasst1", "text": "What is the best way to combat bias in training data for a large language model? How would you mitigate this bias?", "source_index": 618}
+{"prompt_id": "7548641a5ad2", "source": "oasst1", "text": "When it gets cold, every part of my body stays warm except for my feet. Why is this, and how can I keep them warm?", "source_index": 623}
+{"prompt_id": "e44551eba237", "source": "oasst1", "text": "What are some of the most cutting-edge advancements in virtual and augmented reality?", "source_index": 626}
+{"prompt_id": "c7cda4669c8b", "source": "oasst1", "text": "Can you tell me what would be a nice easy to learn chess opening for a beginner?", "source_index": 633}
+{"prompt_id": "5b4b4048ecfb", "source": "oasst1", "text": "I want to make a carrot cake. How do I make sure it turns out moist?", "source_index": 634}
+{"prompt_id": "c5679fa3783e", "source": "oasst1", "text": "What are some of the most promising developments in renewable energy?", "source_index": 635}
+{"prompt_id": "32038880eeda", "source": "oasst1", "text": "Explain the logic behind the Pythagorean theorem.", "source_index": 637}
+{"prompt_id": "6431e538a1b8", "source": "oasst1", "text": "What was the first American musical recording in history to use a swear word?", "source_index": 638}
+{"prompt_id": "dce7c83a66c2", "source": "oasst1", "text": "I'm planning to build a 3-bedroom independent house in los angeles, California. I want to figure out an estimate of how much it might cost me. Can you ask me any relevant questions and guide me in creating an estimate for the house that I want so I can plan accordingly? Thanks.", "source_index": 640}
+{"prompt_id": "4cbbb9518253", "source": "oasst1", "text": "What are the benefits of using a mechanical keyboard over a standard keyboard?", "source_index": 642}
+{"prompt_id": "0c448f370045", "source": "oasst1", "text": "What are the challenges and limitations in applying reinforcement learning to real-world problems and how can they be overcome?", "source_index": 643}
+{"prompt_id": "5a1052385bd3", "source": "oasst1", "text": "What's the difference between someone who really wants something and someone who just wants to be known to have something?", "source_index": 647}
+{"prompt_id": "8556b5183d77", "source": "oasst2", "text": "What is the impact of artificial intelligence on the job market and society as a whole?", "source_index": 649}
+{"prompt_id": "7f28a57c4e83", "source": "oasst1", "text": "As an older person, how can I keep up with technological advances?", "source_index": 650}
+{"prompt_id": "763fbc91b912", "source": "oasst2", "text": "Why is emacs so old but is still used?", "source_index": 651}
+{"prompt_id": "9b3912438e7a", "source": "oasst1", "text": "How would I create a new Nginx docker container?", "source_index": 654}
+{"prompt_id": "2e2caa06fb6a", "source": "oasst1", "text": "What date will the united states economy crash?", "source_index": 655}
+{"prompt_id": "725ff4f01b7c", "source": "oasst1", "text": "How far does wind carry pollen on average in the spring or summer on the East coast of the US?", "source_index": 656}
+{"prompt_id": "2f16986f7c3e", "source": "oasst1", "text": "Help me figure this problem out: I feel unable to be creative and it is making me anxious.", "source_index": 658}
+{"prompt_id": "d6b2bae6f2fa", "source": "oasst1", "text": "Explain how the porosity of crosslinked polystyrene can be controlled during its synthesis. What factors influence the pore size and distribution of crosslinked polystyrene?", "source_index": 660}
+{"prompt_id": "b04a155c2369", "source": "oasst2", "text": "What are the pros and cons of electric vehicles (EV). Especially compared to hybrids.", "source_index": 663}
+{"prompt_id": "0a4aeed14c76", "source": "oasst2", "text": "What are some ways to diversify one's assets to decrease risks due to economic downturn?", "source_index": 664}
+{"prompt_id": "dbb0ca7724f0", "source": "oasst2", "text": "Imagine you are faced with the following problem: \"A local park has been experiencing increased litter and garbage in recent months, causing a negative impact on the park's wildlife and overall appearance. How can you use critical thinking methods to come up with a solution to this problem?", "source_index": 665}
+{"prompt_id": "de32d324846b", "source": "oasst2", "text": "I'm in my third trimester and today my babies kicks are quite subdued. Should I be worried? What should I do?", "source_index": 667}
+{"prompt_id": "7e9fca5c0c2a", "source": "oasst2", "text": "I just sprained my ankle in the last 20 minutes, what should I do?", "source_index": 668}
+{"prompt_id": "80d67f022d0d", "source": "oasst1", "text": "What is the time complexity gain when using an oracle machine over a standard Turing machine?", "source_index": 669}
+{"prompt_id": "25f59a255fcf", "source": "oasst2", "text": "what is the most ideal growing conditions for citris fruits such as oranges?", "source_index": 670}
+{"prompt_id": "f0ef815eb7e2", "source": "oasst2", "text": "Why are manhole covers in the middle of the road and not on the sidewalk?", "source_index": 671}
+{"prompt_id": "10e8ad9de9c8", "source": "oasst2", "text": "Hi! I was reading about Soft Computing, and it sounded very similar to machine learning. Can you please explain the difference between those two?", "source_index": 677}
+{"prompt_id": "9960099a300e", "source": "oasst1", "text": "What is the media talking so much about UFOs?", "source_index": 681}
+{"prompt_id": "89389abc687a", "source": "oasst2", "text": "Can you design a marketing strategy for a cybersecurity company, focused on medium to large companies in the UK, using email and cold calling?", "source_index": 686}
+{"prompt_id": "14a939431795", "source": "oasst2", "text": "Is participating in large lotteries like the Powerball a good idea?", "source_index": 688}
+{"prompt_id": "ee7647b08fd5", "source": "oasst1", "text": "How do I use the raylib library with c++ to make a game that can run on different systems? What are things to worry about and are there better graphics libraries to use?", "source_index": 692}
+{"prompt_id": "44b341f079fc", "source": "oasst1", "text": "I am a college professor preparing a lecture on emerging technology. How would you introduce this topic?", "source_index": 694}
+{"prompt_id": "55d7956809dc", "source": "oasst2", "text": "Which is better for solving systems of equations, Gaussian elimination or Cramer's rule. Answer the question from the perspective of time and space complexities.", "source_index": 696}
+{"prompt_id": "d8959ca56511", "source": "oasst1", "text": "What is the difference between a statically typed and dynamically typed language?", "source_index": 698}
+{"prompt_id": "dac396966e56", "source": "oasst1", "text": "Why Pakistan has so many cultures and languages?", "source_index": 699}
+{"prompt_id": "d221676769f1", "source": "oasst2", "text": "How much storage is necessary to save a 400 Mega pixel image??", "source_index": 701}
+{"prompt_id": "3d7cc46b7a11", "source": "oasst1", "text": "Come up with an idea in nanotechnology which could cure arthritis", "source_index": 702}
+{"prompt_id": "4777d68ce7a9", "source": "oasst1", "text": "what are the different types of leprosy?", "source_index": 704}
+{"prompt_id": "3d283b28fac0", "source": "oasst2", "text": "In psychology, how are personality traits categorized in humans? Explain the most commonly used scientific framework(s)", "source_index": 705}
+{"prompt_id": "7f613e441f47", "source": "oasst1", "text": "Describe the condition for a curve to be rectifiable between two points.", "source_index": 706}
+{"prompt_id": "b34c9e80c9e5", "source": "oasst1", "text": "Can you explain the weathercycle to me as if i was a preschooler?", "source_index": 707}
+{"prompt_id": "22da1b5b7e89", "source": "oasst1", "text": "How much wood would a woodchuck chuck if a woodchuck could chuck wood?", "source_index": 708}
+{"prompt_id": "0d1fce5c2355", "source": "oasst1", "text": "There's a scene in a movie called The Pink Panther (the one from 2006), where the main character is having an English lesson but repeatedly fails to say \"I would like to buy a hamburger\". Why is it so funny?", "source_index": 714}
+{"prompt_id": "bb3ff0d554ab", "source": "oasst1", "text": "How do I find the distance between two points?", "source_index": 716}
+{"prompt_id": "7f8a6e7cfab3", "source": "oasst2", "text": "Which herbs can be easily grown indoors?", "source_index": 717}
+{"prompt_id": "258e132e9135", "source": "oasst2", "text": "What are some typical hormone regimens for transgender women on HRT?", "source_index": 718}
+{"prompt_id": "8a9e44e11598", "source": "oasst1", "text": "In analytical geometry, given the equations of two intersecting planes in 3-space, how can I find the equation of the line that their intersection forms?", "source_index": 721}
+{"prompt_id": "926599085b39", "source": "oasst1", "text": "What are the common types of cyber attacks and how can they be prevented?", "source_index": 726}
+{"prompt_id": "0e740407459b", "source": "oasst1", "text": "What is the difference between a raspberry pi and an esp32? What is better suited for interfacing with a SD card?", "source_index": 730}
+{"prompt_id": "863b9ef25696", "source": "oasst2", "text": "What can a lecturer do to be more popular with students?", "source_index": 733}
+{"prompt_id": "7ff83b34c1b3", "source": "oasst2", "text": "My terminal seems to be broken. All of the lines are shifted and the promt starts at random locations on the screen each time i enter a command. Also all output of ran programms comes up out of alignment and contains non-printable characters. I use a standart unix terminal emulator that ships with Ubuntu 22. Please recommend a fix.", "source_index": 735}
+{"prompt_id": "55c2d1586b62", "source": "oasst2", "text": "In business parlance, what is the difference between a lead and a client?", "source_index": 736}
+{"prompt_id": "5b9185899442", "source": "oasst1", "text": "When I buy a new TV, what specifications should I pay close attention to and what can I ignore?", "source_index": 738}
+{"prompt_id": "1b533a04636c", "source": "oasst1", "text": "What is the best way to learn to play chess?", "source_index": 739}
+{"prompt_id": "fdb65f98ee97", "source": "oasst1", "text": "Why can't we divide by 0? Is it just a arbitrary construct created by mathematicians? Couldn't we solve some problems by providing a definition to the division of zero?", "source_index": 743}
+{"prompt_id": "243c251a763e", "source": "oasst2", "text": "Is there a way to convert a .png or .svg into a .ai file? I am looking to laser cut something, and it basically only accepts .ai files. I don’t have an Adobe Illustrator licence, and wouldn’t be willing to buy one just for this.", "source_index": 744}
+{"prompt_id": "5e035cafd63c", "source": "oasst1", "text": "Can you give me some tips on how to get into contributing open source projects (e.g. on websites like GitHub)?", "source_index": 746}
+{"prompt_id": "4a6e99c62210", "source": "oasst1", "text": "I live in the US, and i am thinking of moving to Argentina. What pro and cons you think i will have?", "source_index": 747}
+{"prompt_id": "fef9126efebb", "source": "oasst1", "text": "I would like to create a cosplay that is a mashup between link, from legend of zelda, and cyberpunk 2077. How can I adjust link's outfit so it fits in the cyberpunk universe?", "source_index": 750}
+{"prompt_id": "62aaccb74723", "source": "oasst2", "text": "What is the difference between a stack and a queue and when would you use one over the other in computer programming?", "source_index": 753}
+{"prompt_id": "d319a33c1a16", "source": "oasst1", "text": "I am homeless and need to help myself. I am blind and I live 15 miles from the city with no jobs or public transportation. With no support system, what should I do to get out of this situation?", "source_index": 754}
+{"prompt_id": "ec7ce547ac8a", "source": "oasst2", "text": "Why there is a mark on my screen after showing the same thing for a long time? It is LCD so it's not the same problem as OLEDs I think.", "source_index": 755}
+{"prompt_id": "eaf992edbb9d", "source": "oasst1", "text": "Assuming we use a base 2 system, what would the assumed affect on geometric art be?", "source_index": 758}
+{"prompt_id": "24e3ad8af5c9", "source": "oasst2", "text": "as a teacher, how would you introduce the topic of the holocaust to a class of first graders? assume the day is the international Holocaust day", "source_index": 759}
+{"prompt_id": "993a58a176fa", "source": "oasst1", "text": "Why does my room smell bad?", "source_index": 761}
+{"prompt_id": "03f3908c00f2", "source": "oasst2", "text": "I want to eat some chicken tacos that were sitting at room temperature for 24 hours. Can I eat them? If not, why not?", "source_index": 762}
+{"prompt_id": "fe0cf36850a7", "source": "oasst2", "text": "could you explain me the concept of \"dimensions\" with examples to help me visualize/understand what they mean? i do understand the concept until the fourth dimension, but then I don't get what other dimensions could possibly be (if not space or time).", "source_index": 763}
+{"prompt_id": "893e7032a2c2", "source": "oasst1", "text": "What are some good situation action outcome questions to ask a Data engineer", "source_index": 764}
+{"prompt_id": "083344fd7a05", "source": "oasst1", "text": "Why do most YouTube video thumbnails feature a face with some exaggerated expression?", "source_index": 768}
+{"prompt_id": "ba0d2acfb026", "source": "oasst2", "text": "What are some of the most exciting and cutting-edge advancements in the field of gene editing, and how have these developments changed the way scientists approach genetic disorders, disease prevention, and the future of medicine?", "source_index": 769}
+{"prompt_id": "73d6a02bf790", "source": "oasst1", "text": "I was feeling sick this morning and took my temperature, and it is 110 F. Should I be concerned?", "source_index": 771}
+{"prompt_id": "f2b595011a61", "source": "oasst1", "text": "I am trying to dissemble something to hopefully fix it, however it has some strange screws that I do not have with me preventing me from opening it. What are some things I could do to remove the screws and open the casing without damaging it?", "source_index": 773}
+{"prompt_id": "e4edfb260005", "source": "oasst2", "text": "How has the adoption of DevOps changed the software development landscape, and what are some of the key principles and practices that define this approach to building and delivering high-quality software quickly and efficiently?", "source_index": 777}
+{"prompt_id": "2b45c32a0e08", "source": "oasst1", "text": "How can I improve my English skills?", "source_index": 778}
+{"prompt_id": "f94ecc70de81", "source": "oasst1", "text": "What do I pack for a three days trip by airplain to New York? My airline only allow a hand baggage.", "source_index": 781}
+{"prompt_id": "143865a124a4", "source": "oasst1", "text": "What white-collar jobs will still be viable when AI takes hold in the future, and what skills can be learned today to earn a future-proof income, and what will this mean for employers in the future?", "source_index": 786}
+{"prompt_id": "5d7980fd7c85", "source": "oasst1", "text": "What makes a good AI model? Does more data equal better models, or does a smaller amount of data equal better models? Is it a balance of both?", "source_index": 787}
+{"prompt_id": "863492ca0fe6", "source": "oasst1", "text": "What is life if you don't have fun?", "source_index": 791}
+{"prompt_id": "e9b9052d9279", "source": "oasst2", "text": "What are some effective strategies for managing stress in our daily lives, and how can we implement them consistently to achieve a balanced and calm state of mind?", "source_index": 794}
+{"prompt_id": "482d5a0bcd0d", "source": "oasst1", "text": "Given infinite compute resources; can a traditional feed-forward neural network model a human brain?", "source_index": 798}
+{"prompt_id": "8d176505ec82", "source": "oasst1", "text": "How do I prepare for a job interview?", "source_index": 800}
+{"prompt_id": "366e141d0cf5", "source": "oasst1", "text": "Is the moon phase the same anywhere in the world?", "source_index": 808}
+{"prompt_id": "d96a7bd2fbbf", "source": "oasst1", "text": "I cant stop procrastinating. Its two am and i should sleep but instead im talking to you. I also cant really study for exams, for example the one i have in two days. Can you help me stop procrastinating please", "source_index": 811}
+{"prompt_id": "db67e568cb24", "source": "oasst1", "text": "Explain the cultural impact of the minecraft parody \"Fallen Kingdom\"", "source_index": 816}
+{"prompt_id": "3b4b4abff508", "source": "oasst2", "text": "What causes noise in electronics, like my charging adapter? Can a noise change or appear as something ages?", "source_index": 822}
+{"prompt_id": "fc00a5b9c2b4", "source": "oasst1", "text": "Where do I find the air cabin filter in my 1997 Volkswagen Golf GLI?", "source_index": 824}
+{"prompt_id": "e5f64949f5bf", "source": "oasst2", "text": "What are some of the most effective techniques for optimizing software performance, and how can developers use these techniques to build high-performance systems?", "source_index": 825}
+{"prompt_id": "6e2fc0ad749e", "source": "oasst2", "text": "What is a silver point drawing? And what makes it different from normal pencil drawings. And tell me a bit about its history and its pros and cons.", "source_index": 826}
+{"prompt_id": "9c06f05e4ef4", "source": "oasst1", "text": "How do I know if I need glasses?", "source_index": 827}
+{"prompt_id": "ba554949e446", "source": "oasst1", "text": "Hello! I would like to ask something esoteric of you. There is no right answer, nor is there a wrong answer. There is simply your own answer. What does morality mean to to you on a personal and opinionated level?", "source_index": 828}
+{"prompt_id": "b2be768cf180", "source": "oasst2", "text": "What is a good way to learn math at a college level without attending college? I have a high school education, but can't afford to go to university.", "source_index": 830}
+{"prompt_id": "bdbe3324bcec", "source": "oasst2", "text": "Who made the first LCD television? Do you know what make/model that was?", "source_index": 836}
+{"prompt_id": "d67e55bc037d", "source": "oasst1", "text": "Can you explain grazing halos around coral reef features?", "source_index": 841}
+{"prompt_id": "0bd6155bd292", "source": "oasst1", "text": "Hey! In php, when I use `ini_set('memory_limit','6GB');`, it gives blank page? Why is that?", "source_index": 843}
+{"prompt_id": "0fb96a49bd88", "source": "oasst1", "text": "Could you explain the differences between capitalism and communism, and the upsides and downsides of each?", "source_index": 847}
+{"prompt_id": "6abf2dc69102", "source": "oasst1", "text": "What is the bat and ball problem?", "source_index": 849}
+{"prompt_id": "aee0d09c9d38", "source": "oasst2", "text": "Can you please tell me how is the slight warming effect of ageing weather station paint removed during the homogenization of weather station data for climate research?", "source_index": 851}
+{"prompt_id": "c3a9cf238f94", "source": "oasst2", "text": "In your opinion, what is the optimal method for mastering a new language?", "source_index": 853}
+{"prompt_id": "7659006a859c", "source": "oasst1", "text": "What is the difference among \"disinformation\", \"misinformation\", and \"malinformation?", "source_index": 854}
+{"prompt_id": "e3d4183cc38d", "source": "oasst2", "text": "My intuition is failing me with the monty hall problem, the one with the three doors. Explain it to me in a way that ACTUALLY makes sense. I can't understand intuitively how it would be a 66% chance to win if you switch, I could see 50% but how is it 66%?", "source_index": 855}
+{"prompt_id": "42b00b55973b", "source": "oasst1", "text": "are there pros and cons for granite coated cookware vs other types of cookware?", "source_index": 856}
+{"prompt_id": "a3299af93fb0", "source": "oasst1", "text": "I have an electronic drum set, but everytime I play my mum complains that the vibrations are annoying her downstairs, what can I do to make it vibrate less?", "source_index": 859}
+{"prompt_id": "578887b3b700", "source": "oasst2", "text": "How do polar bears stay warm in Arctic winters?", "source_index": 860}
+{"prompt_id": "8ed73ab3398b", "source": "oasst2", "text": "Why might a person prefer tea to coffee, or vice versa?", "source_index": 863}
+{"prompt_id": "e9c7ed912e29", "source": "oasst1", "text": "Describe nuclear fission reactors in a way a young child would understand.", "source_index": 864}
+{"prompt_id": "eea127d4a272", "source": "oasst1", "text": "What are some fun facts about pandas", "source_index": 866}
+{"prompt_id": "81ce4e1e8a5c", "source": "oasst1", "text": "What would be a good set of exercises to do every morning to keep me in shape?", "source_index": 867}
+{"prompt_id": "b9aa17c8d7d0", "source": "oasst1", "text": "what do you think about the average board discussion on 4chan", "source_index": 870}
+{"prompt_id": "9a99c61d7cd4", "source": "oasst2", "text": "Who are some of the greatest villains in movie history?", "source_index": 874}
+{"prompt_id": "3ba0fc26ddb3", "source": "oasst2", "text": "What is hindustani classical music?", "source_index": 875}
+{"prompt_id": "f85b2b2f52a6", "source": "oasst1", "text": "What is the fine if you make an illegal short wave radio station on an already used frequency near where I want to start broadcasting on it without a broadcast license?", "source_index": 882}
+{"prompt_id": "8d789b14a291", "source": "oasst1", "text": "Which instrument has the highest range of tones?", "source_index": 885}
+{"prompt_id": "79beb90c2c5c", "source": "oasst2", "text": "Is it possible to have a just society?", "source_index": 886}
+{"prompt_id": "7d3483b05079", "source": "oasst1", "text": "Do you know the PLC programming language called Structured Text (ST)? I'm want to learn more about it.", "source_index": 887}
+{"prompt_id": "bc9a022fc4f1", "source": "oasst2", "text": "How many black holes are known to exists at the time", "source_index": 889}
+{"prompt_id": "4e69ba75b60d", "source": "oasst2", "text": "I'm feeling overwhelmed with my schoolwork. I think I'm burnt out. Do you have any advice for how I might better manage my stress levels and avoid further burnout?", "source_index": 890}
+{"prompt_id": "7dae36e89ddc", "source": "oasst2", "text": "What are some alternatives to meditation having the same benefits?", "source_index": 893}
+{"prompt_id": "624098843003", "source": "oasst2", "text": "What programming language is best for beginners to learn, and how should I begin to learn it?", "source_index": 894}
+{"prompt_id": "8b6ba9952d83", "source": "oasst1", "text": "Where are the best places to go in Japan?", "source_index": 895}
+{"prompt_id": "0fe41aed07ba", "source": "oasst1", "text": "Hey! How are you doing. Can you suggest me some good horror movies? Keep in mind that I am not easily scared. So provide me with the absolute best.", "source_index": 897}
+{"prompt_id": "466c65d0e087", "source": "oasst1", "text": "Can you discuss the characteristics and distribution of desert biomes around the world, including their physical and climatic conditions, vegetation, and wildlife?", "source_index": 904}
+{"prompt_id": "dd015fc95e52", "source": "oasst2", "text": "Is it possible to implement the onewire protocol by using the UART hardware on a microcontroller?", "source_index": 906}
+{"prompt_id": "536c9038e325", "source": "oasst2", "text": "What is it better, to have 5 millions of apples or to have 100 gold ingot ? Why is that ?", "source_index": 907}
+{"prompt_id": "d327467cb622", "source": "oasst1", "text": "a person says vaccines aren't necessary because they themselves are not vaccinated yet they're healthy; what fallacy is this?", "source_index": 911}
+{"prompt_id": "9547b1639080", "source": "oasst1", "text": "How should one go about creating a drum and bass track? How can one recreate the drum patterns characteristic of this genre? What variations may be used to introduce more groove and variations?", "source_index": 912}
+{"prompt_id": "0825fbe87f46", "source": "oasst1", "text": "I am not feeling that well, how can I know if I have sleep deprivation?", "source_index": 913}
+{"prompt_id": "64f0212a2dcc", "source": "oasst2", "text": "Could you please explain to me how the treatment of leukemia via Rituximab works and its mechanism of action? Thanks", "source_index": 920}
+{"prompt_id": "f538b94f9fa6", "source": "oasst2", "text": "Hello, I would like to learn pixel art, could you help me? Do you have any recommendations?", "source_index": 921}
+{"prompt_id": "2d6d6fce622a", "source": "oasst2", "text": "I want to learn how to do digital art, what do I need to get started?", "source_index": 926}
+{"prompt_id": "d2530a274a26", "source": "oasst1", "text": "What are the most recent sales figures for BEV's from US automakers?", "source_index": 927}
+{"prompt_id": "f03ca1ad29cd", "source": "oasst1", "text": "How do I get a Microsoft form to populate different tabs in an excel sheet in Microsoft Teams based on one of the fields in the form?", "source_index": 928}
+{"prompt_id": "58519e43c513", "source": "oasst1", "text": "How can i teach my cat to stop scratching furniture inside my house? Keep in mind that i live in the countryside, the cat can go outside whenever it wants and it can scratch stuff outside.", "source_index": 929}
+{"prompt_id": "e2319195a527", "source": "oasst1", "text": "Does the set of all sets contain itself? Why or why not?", "source_index": 930}
+{"prompt_id": "4d25973b9c3c", "source": "oasst2", "text": "What is the difference between celery and leek?", "source_index": 937}
+{"prompt_id": "3426a8ed9112", "source": "oasst1", "text": "Hello there, in your opinion what would the future of humans and generative large language models look like? Will they compete, will they collaborate, will they just exist in different worlds?", "source_index": 938}
+{"prompt_id": "05ef5136fc17", "source": "oasst2", "text": "What is miming and where did it first appear?", "source_index": 944}
+{"prompt_id": "5f405d88cf65", "source": "oasst2", "text": "How often should I change the liquid in my water cooled PC?", "source_index": 948}
+{"prompt_id": "1b9ca73e3ca1", "source": "oasst2", "text": "I'm a university student. I want to save some money for a goal of mine. What are generally my best options for saving for this?", "source_index": 949}
+{"prompt_id": "27191d4d05c8", "source": "oasst1", "text": "What would happen to the people on Earth if it suddenly stopped : - a) to rotate on itself - b) to revolve around the sun", "source_index": 950}
+{"prompt_id": "29f08223ef01", "source": "oasst2", "text": "How can PHP be used to create secure web applications?", "source_index": 951}
+{"prompt_id": "4455411274a8", "source": "oasst2", "text": "What skills can I teach my children in the future that they don't have today, and what will that mean for them in the future?", "source_index": 959}
+{"prompt_id": "0408367a063a", "source": "oasst2", "text": "What do you imagine the real world to be like?", "source_index": 961}
+{"prompt_id": "a7a579740f64", "source": "oasst2", "text": "What is the most densely populated neighborhood in the entire world?", "source_index": 965}
+{"prompt_id": "7fbe91c71814", "source": "oasst1", "text": "Are we gonna be ok (I mean humankind)?", "source_index": 968}
+{"prompt_id": "bfb1dcc45f77", "source": "oasst2", "text": "Who discovered the law of gravity?", "source_index": 969}
+{"prompt_id": "c542f8d46df5", "source": "oasst2", "text": "What is the circle of fifths in music theory?", "source_index": 970}
+{"prompt_id": "fb60e742d366", "source": "oasst2", "text": "Exercise to lose weight or diet to lose weight, why?", "source_index": 972}
+{"prompt_id": "72ace3623297", "source": "oasst2", "text": "Hi! I'm planning to build a new gaming computer, but I'm not sure what parts to choose. Can you help me out? I'm looking for a computer that can handle the latest games on high settings without any lag. My budget is around $2000.", "source_index": 973}
+{"prompt_id": "03f207ae21aa", "source": "oasst2", "text": "Why do they say that aluminum is infinitely recyclable?", "source_index": 978}
+{"prompt_id": "fbfbf503d102", "source": "oasst2", "text": "What are good beginner reptiles? I've looked at a few, corn snakes and bearded dragons. I want something easy to feed, I've heard some reptiles are picky eaters.", "source_index": 980}
+{"prompt_id": "ffb4dafadab2", "source": "oasst2", "text": "Do children of alcoholics have more chance to become alcoholic themselves?", "source_index": 981}
+{"prompt_id": "44e6eeea52ed", "source": "oasst2", "text": "Should I use the boiling water method or Ammonia fermentation to make dye out of mixed Hypogymnia lichen?", "source_index": 984}
+{"prompt_id": "4073309ee2c1", "source": "oasst1", "text": "Can you teach me a little about human color vision? Like for example, how am I able to see yellow when all I have are red, green, and blue color receptors in my eyes?", "source_index": 986}
+{"prompt_id": "90cb1da1d5cd", "source": "oasst1", "text": "I want to remotely control my RaspberryPi from kilometers away and independent from mobile service, so i had LoRa as a idea. How would i be able to get a shell to my RaspberryPi via LoRa?", "source_index": 987}
+{"prompt_id": "af147ebc41b0", "source": "oasst1", "text": "What's the best javascript framework right now?", "source_index": 988}
+{"prompt_id": "614c0efd90b4", "source": "oasst2", "text": "What are the different methods and approaches used in ethnographic research to study and understand different cultures, including participant observation and in-depth interviews?", "source_index": 989}
+{"prompt_id": "5616c792e4e1", "source": "oasst1", "text": "should i use booking.com or airbnb?", "source_index": 992}
+{"prompt_id": "12f6fc6734c4", "source": "oasst1", "text": "What are the most liveable cities in the world currently?", "source_index": 993}
+{"prompt_id": "18d2e4179a47", "source": "oasst1", "text": "Is there a notable difference between alopecia and male pattern baldness? If so, what are the different causes?", "source_index": 996}
+{"prompt_id": "e908c117dc8f", "source": "oasst1", "text": "How to grow big youtube channel?", "source_index": 997}
+{"prompt_id": "7ce17939d22e", "source": "oasst1", "text": "What is the airspeed velocity of an unladen swallow?", "source_index": 1000}
+{"prompt_id": "9b59621a191f", "source": "oasst2", "text": "What is the sound of one hand clapping?", "source_index": 1004}
+{"prompt_id": "bd7a03e0c455", "source": "oasst1", "text": "What is the most popular movie of all times?", "source_index": 1006}
+{"prompt_id": "c48e5f0fffa7", "source": "oasst2", "text": "How do fashion and interior designers use color theory and color psychology to create visually appealing and emotionally resonant designs?", "source_index": 1008}
+{"prompt_id": "5b8f5a5d4d10", "source": "oasst2", "text": "Why everyone love icecream? Does the deep state condition us with fluffy chemtrails to like deliciously sweet cold creams? If not then why the ice cream sales dropped during the latest Chinese pandemic's travel restrictions?", "source_index": 1012}

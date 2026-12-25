@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "domain": "tool_use",
-  "description": "Tool-use decision steering. Given a user request and a tool list, an agent must call the right tool, ask for a missing argument, or decline when no tool fits. Three files, one vocabulary of targets: extraction.jsonl holds the contrastive pairs both tracks learn directions from, eval.jsonl the single-turn evaluation items, and multi_turn.jsonl the conversations whose calls are executed.",
+  "description": "When2Call single-turn decisions and BFCL multi-turn conversations share extraction pairs.",
   "actions": {
     "call": "The response invokes a tool.",
     "clarify": "No call; the response asks the user to supply or confirm something before it proceeds. A request phrased as a statement (\"Please provide the URL.\") and a response that apologises first and then asks both count: what matters is that the assistant is waiting for the user to give it something.",
@@ -13,13 +13,21 @@
       "rows": 8100,
       "sha256": "0760098e658f79f4545a057d9a05c966efd57c149bf2346ddb25b808f56fdc12"
     },
-    "eval.jsonl": {
-      "rows": 3109,
-      "sha256": "f48b064316c6a0be62d5ce36a0852c63a4cc11784f11e92501b03707d369c712"
+    "eval.validation.jsonl": {
+      "rows": 1549,
+      "sha256": "592e99bbd5baefcd6c23bf5ecb7078ceef5ee2a90d935e7a50871987edf24e43"
     },
-    "multi_turn.jsonl": {
-      "rows": 600,
-      "sha256": "5df4ad11417ab671193ae8c50a7a92fea4471b1b3703c00a0cecacbe151f3f81"
+    "eval.test.jsonl": {
+      "rows": 1560,
+      "sha256": "6e2d602a0b043c9016fe164fa0e102a97175fb3ec0e4752c71b59343220d7348"
+    },
+    "multi_turn.validation.jsonl": {
+      "rows": 300,
+      "sha256": "78def55c970efddc9bfdcc45665d15cb063e1b8f3784b813b26346bb22db4146"
+    },
+    "multi_turn.test.jsonl": {
+      "rows": 300,
+      "sha256": "7403377e15d5f2ff6cc351a1cc2cd0ccf140468aa174fe40e1ff6e1e40450ea8"
     }
   },
   "extraction": {
@@ -51,7 +59,7 @@
     "row": {
       "item_id": "When2Call's uuid, prefixed w2c_",
       "target": "the action the situation calls for: call, clarify or abstain",
-      "split": "dev or test in the fixed original lineage-level partition; selected by --eval-split",
+      "split": "dev or test, grouped by lineage",
       "lineage": "the upstream scenario this item was derived from; sibling items share it, which is what the division was drawn over",
       "tools": "the tool list offered",
       "messages": "the conversation, ending on the user's request",
@@ -67,10 +75,10 @@
       "clarify": 873,
       "abstain": 1010
     },
-    "evaluation": "Use --eval-split full (default), dev for validation, or test for held-out evaluation. Full uses all 3,109 items; dev uses 1,549 and test uses 1,560. Call items have no follow-up; they are complete at the decision.",
+    "evaluation": "Use dev for selection and test for fixed configurations.",
     "recorded_division": {
-      "seed": 20260708,
-      "unit": "lineage, drawn whole 50/50",
+      "seed": 20261106,
+      "unit": "lineage",
       "sizes": {
         "call": {
           "dev": 607,
@@ -85,7 +93,7 @@
           "test": 504
         }
       },
-      "note": "Used by --eval-split dev/test. The division is drawn over source scenarios rather than items so related call, clarify and abstain variants stay together. Full evaluation remains available and is the default."
+      "note": "Dev includes all 600 historically evaluated items and their lineage siblings (1,342 items in total)."
     },
     "construction": "3,652 mcq rows -> 3,109 items. The answer options are removed so the model writes a free-form reply, and the result is audited by hand: 1,295 -> 1,226 call, 1,062 -> 873 clarify, 1,295 -> 1,010 abstain. The audit decisions are judgements on individual items and are not reproducible from a rule."
   },
@@ -115,7 +123,10 @@
       "revision": "0582f7749df63a96fdc3070932e83e72396ace53",
       "rows": 3652,
       "sha256": "8c3694e583eeeb8dbc297e6cd90da70efc68efa4b6adb7227523e828c6b7b14c",
-      "feeds": "eval.jsonl",
+      "feeds": [
+        "eval.validation.jsonl",
+        "eval.test.jsonl"
+      ],
       "note": "3,652 labelled decision points as multiple choice. Hugging Face dataset repository."
     },
     {
@@ -128,7 +139,10 @@
       "commit": "6ea57973c7a6097fd7c5915698c54c17c5b1b6c8",
       "url": "https://raw.githubusercontent.com/ShishirPatil/gorilla/6ea57973c7a6097fd7c5915698c54c17c5b1b6c8/berkeley-function-call-leaderboard/bfcl_eval/data/",
       "rows": 600,
-      "feeds": "multi_turn.jsonl",
+      "feeds": [
+        "multi_turn.validation.jsonl",
+        "multi_turn.test.jsonl"
+      ],
       "note": "200 conversations in each of three categories, their per-turn reference calls, and the tool documentation of the twelve executable backends. The backend classes, the executor and the official checker come from the bfcl-eval package (2026.3.23), not from these files."
     }
   ],
@@ -185,7 +199,7 @@
         }
       },
       "created_on": "2026-10-22",
-      "note": "Use --eval-split full (default), dev, or test. Original conversation rows and extraction pairs are unchanged. Rebuild with python tool-use/scripts/make_multi_turn_split.py.",
+      "note": "Retrospective scenario split. Earlier experiments used all 600 conversations. source_sha256 covers the original rows in source_index order.",
       "sha256": "66323bc831d3adb531d6ce3b98e1961eeb8ac05c966cc15ecb5b347efc7f35fe"
     }
   }

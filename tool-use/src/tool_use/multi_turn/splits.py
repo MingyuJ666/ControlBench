@@ -71,23 +71,20 @@ def build_split(rows: list[dict], source_sha256: str, seed: int = SEED) -> dict:
             "test": [row["item_id"] for row in rows if row["item_id"] not in dev]}
 
 
-def load_split(rows: list[dict], path: Path, source: Path) -> dict[str, set[str]]:
-    """Reject stale, incomplete, overlapping, or scenario-leaking partitions."""
-    record = json.loads(path.read_text(encoding="utf-8"))
-    if record.get("schema_version") != 1:
-        raise ValueError(f"{path}: unsupported split schema")
-    if record.get("source_sha256") != hashlib.sha256(source.read_bytes()).hexdigest():
-        raise ValueError(f"{path}: split was built for different multi-turn data")
+def rebuild_split(inputs: Path) -> dict:
+    rows = []
     partitions = {}
-    for split in ("dev", "test"):
-        ids = record[split]
-        if not isinstance(ids, list) or not ids or len(ids) != len(set(ids)):
-            raise ValueError(f"{path}: {split} must contain unique item IDs")
-        partitions[split] = set(ids)
-    dev, test = partitions["dev"], partitions["test"]
-    if dev & test or dev | test != {row["item_id"] for row in rows}:
-        raise ValueError(f"{path}: dev/test must partition every multi-turn item exactly once")
-    for group in scenario_groups(rows):
-        if dev.intersection(group) and test.intersection(group):
-            raise ValueError(f"{path}: related scenarios occur in both dev and test")
-    return partitions
+    for split, suffix in (("dev", "validation"), ("test", "test")):
+        with (inputs / f"multi_turn.{suffix}.jsonl").open(encoding="utf-8") as stream:
+            part = [json.loads(line) for line in stream]
+        partitions[split] = [row["item_id"] for row in part]
+        rows.extend(part)
+    rows.sort(key=lambda row: row["source_index"])
+    for i, row in enumerate(rows):
+        if row.pop("source_index") != i:
+            raise ValueError("missing or duplicate conversation index")
+    raw = "".join(json.dumps(row, ensure_ascii=False) + "\n" for row in rows)
+    record = build_split(rows, hashlib.sha256(raw.encode()).hexdigest())
+    if any(record[key] != ids for key, ids in partitions.items()):
+        raise ValueError("conversation files disagree with scenario grouping")
+    return record

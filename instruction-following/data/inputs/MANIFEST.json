@@ -7,9 +7,13 @@
       "rows": 1014,
       "sha256": "879043f2f36d239ae52eae374d8e140e088be5f34d11e44df7f2d21928381a63"
     },
-    "prompts/eval.jsonl": {
-      "rows": 1014,
-      "sha256": "f21c627675803fd5fc37a6349e8caad29f67286f6bbdd7209de8a16de99d084f"
+    "prompts/validation.jsonl": {
+      "rows": 405,
+      "sha256": "c644cbc333f5db8590860f8e23f7a60ea39e503b0f8e62f73505c339b6c11aee"
+    },
+    "prompts/test.jsonl": {
+      "rows": 609,
+      "sha256": "d1850b476db682fb0b59d7a356065bfae4af9c5176f1d1ede599e203808d79e2"
     }
   },
   "split": {
@@ -41,6 +45,16 @@
       "license": "Apache-2.0"
     }
   ],
-  "construction": "8608 extracted rows -> 5252 unique -> 4228 after rule filtering -> semantic screening -> 2028 shared pool. The original fixed-seed split produced 1014 extraction, 405 dev and 609 test prompts. The evaluation file concatenates the original dev then test rows without reshuffling or changing any row. The construction scripts and full filtering record live in the instruction-following repository (aslcai/instruction-following, DATA.md and data_construction/). The two files here are verified by the sha256 values above.",
-  "frozen_on": "2026-09-06"
+  "construction": "8608 extracted rows -> 5252 unique -> 4228 after rule filtering -> semantic screening -> 2028 shared pool. Extraction (1014) and evaluation (1014) membership is unchanged. The 2026-11-06 evaluation partition puts every archived evaluation prompt in dev and preserves 405 dev / 609 test. source_index restores the original full evaluation order. Original filtering records: aslcai/instruction-following, DATA.md and data_construction/.",
+  "frozen_on": "2026-09-06",
+  "evaluation_partition": {
+    "seed": 20261106,
+    "historically_evaluated": 200,
+    "sizes": {
+      "dev": 405,
+      "test": 609
+    },
+    "unit": "carrier prompt, shared by all five targets",
+    "policy": "All 200 previously evaluated prompts are in dev. Sample the remaining 205 from the sorted unused IDs."
+  }
 }

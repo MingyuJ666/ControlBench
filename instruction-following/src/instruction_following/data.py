@@ -1,10 +1,4 @@
-"""Carrier prompts and the task views derived from them.
-
-inputs/prompts/extraction.jsonl and eval.jsonl hold {"prompt_id", "source", "text"} rows;
-inputs/MANIFEST.json records sizes, hashes and provenance. Task-specific
-pairs and evaluation items are built at load time so the instruction wording
-lives in one place (tasks.py).
-"""
+"""Shared extraction and evaluation prompts for all five tasks."""
 
 import json
 
@@ -13,11 +7,8 @@ from .tasks import TASKS, make_pair, make_prompted_prompt
 
 NAME = "instruction_following"
 INPUTS = input_root(NAME)
-EVAL_SPLIT = "full"
-EVAL_SPLITS = ("full", "dev", "test")
-# MANIFEST.json construction: eval concatenates the original 405 dev rows,
-# then 609 test rows, without reshuffling.
-DEV_SIZE = 405
+EVAL_SPLIT = "dev"
+EVAL_FILES = {"dev": "validation", "test": "test"}
 
 
 def load_prompts(split: str) -> list[dict]:
@@ -43,17 +34,11 @@ def extraction_pairs(task: str) -> list[dict]:
     return out
 
 
-def eval_items(task: str, split: str = "full") -> list[dict]:
-    """Shared carrier prompts from the full pool or its original dev/test split."""
-    if split not in EVAL_SPLITS:
-        raise ValueError(f"choose an evaluation split from {EVAL_SPLITS}, got {split!r}")
-    prompts = load_prompts("eval")
-    if split == "dev":
-        prompts = prompts[:DEV_SIZE]
-    elif split == "test":
-        prompts = prompts[DEV_SIZE:]
+def eval_items(task: str, split: str = EVAL_SPLIT) -> list[dict]:
+    if split not in EVAL_FILES:
+        raise ValueError(f"invalid split: {split!r}")
     out = []
-    for row in prompts:
+    for row in load_prompts(EVAL_FILES[split]):
         base = row["text"].strip()
         out.append({"task": task, "item_id": f"{task}_{split}_{row['prompt_id']}", "prompt_id": row["prompt_id"],
                     "base_prompt": base, "prompted_prompt": make_prompted_prompt(base, task),

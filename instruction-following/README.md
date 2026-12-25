@@ -25,19 +25,12 @@ derived from OpenAssistant OASST1/OASST2.
 | File under `data/inputs/` | Prompts | Purpose |
 |---|---:|---|
 | `prompts/extraction.jsonl` | 1,014 | Construct training pairs for each target |
-| `prompts/eval.jsonl` | 1,014 | Evaluate each target |
+| `prompts/validation.jsonl` | 405 | Dev and model selection |
+| `prompts/test.jsonl` | 609 | Final evaluation |
 
-The extraction and evaluation sets are disjoint. [MANIFEST.json](data/inputs/MANIFEST.json)
-records their sources, construction, revisions, and checksums.
-
-| `--eval-split` | Evaluation rows | Prompts per target |
-|---|---|---:|
-| `full` (default) | All rows | 1,014 |
-| `dev` | Original first 405 rows | 405 |
-| `test` | Original remaining 609 rows | 609 |
-
-Sampling applies within the selected split. Splits have separate run directories
-and reuse compatible training artifacts.
+Campaigns and single stages use dev. All five targets share the same prompts
+in each split. `items(target, "test")` reads the test prompts.
+[MANIFEST.json](data/inputs/MANIFEST.json) records provenance and checksums.
 
 ## Setup
 
@@ -85,7 +78,7 @@ python bench.py --domain instruction_following -- \
   --gpus 0 --batch 4 --max-new 512 --dry-run
 ```
 
-Run the full training and evaluation sets:
+Use all extraction pairs and dev prompts:
 
 ```bash
 python bench.py --domain instruction_following -- \
@@ -116,8 +109,7 @@ python bench.py --domain instruction_following -- \
 |---|---|---|
 | `--out` | Output directory for this experiment | Domain output path below |
 | `--targets` | Comma-separated target IDs | All five targets |
-| `--eval-split` | Evaluation partition | `full` |
-| `--sample`, `--seed` | Evaluation prompts per target and sampling seed | All prompts; seed 42 when sampling |
+| `--sample`, `--seed` | Dev prompts per target and sampling seed | All dev prompts; seed 42 when sampling |
 | `--train-sample`, `--train-seed` | Training pairs per target and sampling seed | All pairs; seed 42 when sampling |
 | `--max-new` | Generated tokens per response | 3,072 |
 | `--revision` | Model and tokenizer revision | Model repository default |

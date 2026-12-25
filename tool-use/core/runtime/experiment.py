@@ -35,7 +35,6 @@ class Run:
     train_seed: int = 42
     iti_top_k: int = iti.DEFAULT_TOP_K
     iti_seed: int = iti.DEFAULT_SEED
-    eval_split: str = "full"
     _training_pairs: dict = field(default_factory=dict, init=False, repr=False)
     _evaluation_items: dict = field(default_factory=dict, init=False, repr=False)
 
@@ -52,9 +51,9 @@ class Run:
     @property
     def experiment(self):
         if self.sample is not None:
-            name = f"{self.eval_split}-sample-{self.sample}-seed-{self.seed}"
+            name = f"{self.domain.EVAL_SPLIT}-sample-{self.sample}-seed-{self.seed}"
         else:
-            name = self.eval_split if self.limit is None else f"{self.eval_split}-limit-{self.limit}"
+            name = self.domain.EVAL_SPLIT if self.limit is None else f"{self.domain.EVAL_SPLIT}-limit-{self.limit}"
         return name if self.training is None else f"{name}-{self.training}"
 
     def training_pairs(self, target):
@@ -120,7 +119,7 @@ class Run:
 
     def items(self, target):
         if target not in self._evaluation_items:
-            items = self.domain.items(target, self.eval_split)
+            items = self.domain.items(target, self.domain.EVAL_SPLIT)
             if self.sample is not None:
                 if self.sample > len(items):
                     raise ValueError(f"{target}: --sample {self.sample} exceeds {len(items)} evaluation items")
@@ -254,6 +253,7 @@ class Run:
         try:
             summary = json.loads((self.directory(method, target).parent / "summary.json").read_text())
             return (summary["run_fingerprint"] == self.score_fingerprint(method, target)
+                    and summary.get("primary_metric") == getattr(self.domain, "PRIMARY_METRIC", None)
                     and [r["config"] for r in summary["rows"]] == [c.id for c in self.candidates(method)]
                     and all((self.directory(method, target, c.id) / "summary.json").is_file()
                             for c in self.candidates(method)))
@@ -340,7 +340,7 @@ class Run:
                 raise ValueError(f"incomplete generations for {method}/{target}; run cbench-run generate with the same options first")
             if force or not self.judged(method, target):
                 self.domain.prepare_judging(self.model, self.experiment, method_key(method), target,
-                                            [c.id for c in self.candidates(method)], self.items(target), self.eval_split)
+                                            [c.id for c in self.candidates(method)], self.items(target), self.domain.EVAL_SPLIT)
                 directory = self.directory(method, target)
                 (directory.parent / "summary.json").unlink(missing_ok=True)
                 for cand in self.candidates(method):
@@ -363,9 +363,12 @@ class Run:
             rows = []
             for cand in self.candidates(method):
                 metrics = self.domain.metrics(self.model, self.experiment, method_key(method), target, cand.id,
-                                              self.items(target), self.eval_split, extra=dict(cand.parameters))
+                                              self.items(target), self.domain.EVAL_SPLIT, extra=dict(cand.parameters))
                 rows.append({"config": cand.id, **metrics})
             output = self.directory(method, target).parent / "summary.json"
-            write_json(output, {"model": self.model, "method": method, "target": target, "split": self.eval_split,
-                                "n": len(self.items(target)), "run_fingerprint": self.score_fingerprint(method, target), "rows": rows})
+            summary = {"model": self.model, "method": method, "target": target, "split": self.domain.EVAL_SPLIT,
+                       "n": len(self.items(target)), "run_fingerprint": self.score_fingerprint(method, target)}
+            if primary := getattr(self.domain, "PRIMARY_METRIC", None):
+                summary["primary_metric"] = primary
+            write_json(output, {**summary, "rows": rows})
             print(f"score {method}/{target}: {len(rows)} configurations, {len(self.items(target))} items -> {output}", flush=True)

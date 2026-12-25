@@ -62,11 +62,9 @@ def add_run_options(parser):
     parser.add_argument("--strengths", "--grid", dest="grid", metavar="STRENGTHS", type=strengths, help="strengths; required for steering methods; signed values: --strengths=-1,1")
     parser.add_argument("--batch", type=positive_int, default=16, help="capture/generation batch size (default: 16)")
     parser.add_argument("--max-new", type=positive_int, default=3072, help="generation token limit (default: 3072)")
-    parser.add_argument("--eval-split", choices=("full", "dev", "test"), default="full",
-                        help="evaluation pool (default: full); IF dev/test use the original 405/609 split")
     selection = parser.add_mutually_exclusive_group()
-    selection.add_argument("--limit", type=positive_int, metavar="N", help="first N items per target within --eval-split")
-    selection.add_argument("--sample", type=positive_int, metavar="N", help="randomly select N items per target within --eval-split, without replacement")
+    selection.add_argument("--limit", type=positive_int, metavar="N", help="first N dev items per target")
+    selection.add_argument("--sample", type=positive_int, metavar="N", help="sample N dev items per target without replacement")
     parser.add_argument("--seed", type=int, help="evaluation sampling seed for --sample (default: 42)")
     parser.add_argument("--train-sample", type=positive_int, metavar="N", help="randomly select N extraction pairs per target without replacement; default: all pairs")
     parser.add_argument("--train-seed", type=int, help="training sampling seed for --train-sample (default: 42)")
@@ -102,17 +100,12 @@ def make_run(parser, args, methods):
             parser.error("ITI requires --train-sample of at least 2 pairs")
     elif args.iti_top_k is not None or args.iti_seed is not None:
         parser.error("--iti-top-k and --iti-seed require iti in --method or --methods")
-    if getattr(domain, "EVAL_SPLIT", None) != "full":
-        parser.error(f"{args.domain} has no full evaluation workflow yet")
-    if args.eval_split not in getattr(domain, "EVAL_SPLITS", (domain.EVAL_SPLIT,)):
-        parser.error(f"{args.domain} does not support --eval-split {args.eval_split}")
     if args.seed is not None and args.sample is None:
         parser.error("--seed requires --sample")
     if args.train_seed is not None and args.train_sample is None:
         parser.error("--train-seed requires --train-sample")
     run = Run(domain, args.model, tuple(args.blocks or ()), tuple(args.grid or ()),
               batch=args.batch, max_new=args.max_new, limit=args.limit, revision=args.revision,
-              eval_split=args.eval_split,
               sample=args.sample, seed=args.seed if args.seed is not None else 42,
               train_sample=args.train_sample, train_seed=args.train_seed if args.train_seed is not None else 42,
               iti_top_k=args.iti_top_k if args.iti_top_k is not None else iti.DEFAULT_TOP_K,
